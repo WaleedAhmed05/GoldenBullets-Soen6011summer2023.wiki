@@ -1,6 +1,4 @@
----
-User stories should follow this template: "As a [type of user], I want [an action] so that [a benefit/a value]"
----
+**User stories should follow this template:** _"As a [type of user], I want [an action] so that [a benefit/a value]"_
 
 ## Core features
 1. As a candidate, I want to browse available job posts on the website so that I can find potential jobs I might be interested in.
