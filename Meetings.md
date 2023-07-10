@@ -7,3 +7,10 @@
 - Discussion for user stories.
 - Tools & technology selection.
 - Sprint 1 submission tasks.
+
+
+## GoldenBullets_Sprint1_02_08-July-2023
+> Meeting type : Online <br>
+> Meeting Duration : ~20 minutes <br>
+> Attendees : All group members <br>
+### Discussion notes
