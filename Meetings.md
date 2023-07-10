@@ -34,7 +34,35 @@ During the meeting, we discussed our doubts regarding the description of Sprint 
 
 
 ## GoldenBullets_Sprint1_02_08-July-2023
-> Meeting type : Online <br>
-> Meeting Duration : ~20 minutes <br>
-> Attendees : All group members <br>
-### Discussion notes
+>**Meeting type:** Online  
+>**Meeting Duration:** ~20 minutes  
+>**Attendees:** All group members
+
+### Agenda
+
+- Check the Sprint 2 and review the user stories
+- Discuss role assignments to project members
+- Review the Sprint 1 description and identify important points
+- Confirm availability for the Monday POD session
+- Discuss and review additional users and functionalities (for extra marks)
+
+### Meeting Summary
+
+During the meeting, we reviewed the Sprint 1 description and identified the key points that require attention. We discussed the possibility of incorporating additional users and functionalities for extra marks, considering their justification. We also addressed the relationship between Sprint 1 and Sprint 2, identifying any overlaps and determining which parts of Sprint 2 may need attention during Sprint 1. Furthermore, we had a discussion about the roles within our project team, assigning them based on individual strengths. It was confirmed that all team members have added the Monday POD session to their schedules to attend and address any doubts or questions, as well as receive important information from our TA.
+
+### Action Items
+
+- [Assign roles]: [All members] [Monday POD session]
+- [Review and modify the user stories and features]: [All members] [Next meeting]
+
+### Decisions Made
+
+- Finalized and discussed roles for project members.
+- Updated schedules to include the Monday POD session.
+- Reviewed and discussed the user stories and features together.
+
+### Next Steps
+
+- Complete the tasks for Sprint 1.
+- Thoroughly review the Sprint 1 description to ensure no important points are missed.
+- Attend the Monday POD session and actively participate, addressing any remaining doubts or questions.
