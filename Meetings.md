@@ -72,3 +72,32 @@ During the meeting, we reviewed the Sprint 1 description and identified the key 
 > **Meeting type:** In Person  
 > **Meeting Duration:** ~45 minutes  
 > **Attendees:** All group members
+
+### Agenda
+
+1. Discuss our doubts and identify the modifications needed after the POD session with the TA.
+2. Review and address the modifications suggested by the professor during and after the class.
+3. Organize the structure of our GitHub repository as per the requested format.
+4. Discuss the format and creation of tasks for each user story.
+5. Review and finalize our user stories.
+
+### Meeting Summary
+
+During the meeting, we discussed the doubts and questions raised during the POD session with the TA, ensuring that we have a clear understanding of the modifications required. We reviewed and addressed the modifications suggested by the professor during and after the class, considering their impact on our project. Revisiting our previous meeting notes, we ensured they meet the requested structure and made any necessary updates. Additionally, we had a detailed discussion about organizing the structure of our GitHub repository, focusing on the requested format to ensure clarity and ease of navigation. We also discussed the format and creation of tasks for each user story, aiming to define a standardized approach for tracking and progress monitoring. Finally, we reviewed and finalized our user stories, ensuring their accuracy and completeness.
+
+### Action Items
+
+- [Add tasks for each user story as issues]: [All members] [Next meeting]
+- [Reorganize our GitHub repository]: [All members] [Next meeting]
+- [Check and prepare all the requirements for Sprint 1, review and ensure completion before submission]: [All members] [Next meeting]
+
+### Decisions Made
+
+- Discussed the changes needed to reorganize the project based on the feedback received.
+- Agreed to create tasks for each user story in a specified format to facilitate tracking and progress monitoring.
+
+### Next Steps
+
+- Add tasks for each user story as issues in our GitHub repository, ensuring they are clearly defined and assigned.
+- Reorganize our GitHub repository according to the requested structure, ensuring a logical and easily navigable organization of folders and files.
+- Review and ensure completion of all the requirements for Sprint 1 before the submission deadline, addressing any outstanding tasks or modifications.
