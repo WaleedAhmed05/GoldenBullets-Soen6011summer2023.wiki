@@ -1,10 +1,41 @@
 **User stories should follow this template:** _"As a [type of user], I want [an action] so that [a benefit/a value]"_
 
 ## Core Features
-1. As a candidate, I want to browse available job posts on the website so that I can find potential jobs I might be interested in.
-2. As an employer, I want to create and manage job postings so that I can get applications from interested candidates.
-3. As a candidate, I want to apply to job postings and be notified if I am selected so that I can track my application status.
-4. As a candidate, I want to create and manage my profile so that I can present my academic and work experiences to potential employers.
+## Core Features
+
+1. [As a candidate, I want to browse available job posts on the website so that I can find potential jobs I might be interested in.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/15)
+
+   - [Task 1.1: Create a database schema for storing job posts](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/16)
+   - [Task 1.2: Implement an API endpoint for fetching all job posts](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/17)
+   - [Task 1.3: Build the UI for the job browsing page](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/18)
+   - [Task 1.4: Implement an API endpoint for fetching individual job posts](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/19)
+   - [Task 1.5: Build the UI for individual job posts](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/20)
+   - [Task 1.6: Integrate the backend API with the frontend interface](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/21)
+
+2. [As an employer, I want to create and manage job postings so that I can get applications from interested candidates.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/32)
+
+   - [Task 2.1: Design the UI of job posting form](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/27)
+   - [Task 2.2: Develop the backend logic for job posting functionality](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/28)
+   - [Task 2.3: Create the UI for employers to view and manage their posted jobs](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/29)
+   - [Task 2.4: Develop application tracking](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/30)
+   - [Task 2.5: Implement a notification system to inform employers about new applications or updates on their job postings](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/31)
+
+3. [As a candidate, I want to apply to job postings and be notified if I am selected so that I can track my application status.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/33)
+
+   - [Task 3.1: Design the application form for candidates to submit their job applications](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/34)
+   - [Task 3.2: Implement an API endpoint to receive and process job applications](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/35)
+   - [Task 3.3: Store the submitted job applications in a database](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/36)
+   - [Task 3.4: Build a notification system to notify candidates about their application status](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/37)
+   - [Task 3.5: Implement an API endpoint to track application status](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/38)
+   - [Task 3.6: Develop a user interface for candidates to view and track their application status](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/39)
+
+4. [As a candidate, I want to create and manage my profile so that I can present my academic and work experiences to potential employers.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/22)
+
+   - [Task 4.1: Create a database schema for storing profile information](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/23)
+   - [Task 4.2: Create a function in the database for editing profile information](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/24)
+   - [Task 4.3: Implement an API endpoint for fetching potential employers](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/25)
+   - [Task 4.4: Implement a UI to fetch the profile from the database and present it to assigned employers](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/26)
+
 
 ## Basic Features
 1. As a candidate/employer/administrator, I want to sign up and login using my Google account so that I do not have to manage another set of username/password for this website.
