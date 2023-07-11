@@ -1,7 +1,6 @@
 **User stories should follow this template:** _"As a [type of user], I want [an action] so that [a benefit/a value]"_
 
 ## Core Features
-## Core Features
 
 1. [As a candidate, I want to browse available job posts on the website so that I can find potential jobs I might be interested in.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/15)
 
