@@ -87,9 +87,9 @@ During the meeting, we discussed the doubts and questions raised during the POD 
 
 ### Action Items
 
-- [Add tasks for each user story as issues]: [All members] [Next meeting]
-- [Reorganize our GitHub repository]: [All members] [Next meeting]
-- [Check and prepare all the requirements for Sprint 1, review and ensure completion before submission]: [All members] [Next meeting]
+- [Add tasks for each user story as issues]: [All members] [Sprint 1 - July 12, 2023]
+- [Reorganize our GitHub repository]: [All members] [Sprint 1 - July 12, 2023]
+- [Check and prepare all the requirements for Sprint 1, review and ensure completion before submission due date]: [All members] [Sprint 1 - July 12, 2023]
 
 ### Decisions Made
 
