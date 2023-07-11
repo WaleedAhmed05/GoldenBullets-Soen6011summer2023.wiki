@@ -66,3 +66,9 @@ During the meeting, we reviewed the Sprint 1 description and identified the key 
 - Complete the tasks for Sprint 1.
 - Thoroughly review the Sprint 1 description to ensure no important points are missed.
 - Attend the Monday POD session and actively participate, addressing any remaining doubts or questions.
+
+
+## GoldenBullets_Sprint1_03_10-July-2023
+> **Meeting type:** In Person  
+> **Meeting Duration:** ~45 minutes  
+> **Attendees:** All group members
