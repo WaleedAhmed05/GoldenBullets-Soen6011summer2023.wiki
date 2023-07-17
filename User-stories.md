@@ -3,13 +3,35 @@
 ## Core Features
 
 1. [As a candidate, I want to browse available job posts on the website so that I can find potential jobs I might be interested in.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/15)
-
+  
+   - Description: This user story focuses on providing candidates with the ability to browse and search for job posts on the website.
+   - Points: 15
+   - Risks: Potential risks include performance issues with loading a large number of job posts or challenges in implementing efficient search functionality.
+   - Priority: High
+ 
    - [Task 1.1: Create a database schema for storing job posts](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/16)
+     - Points: 2
+     - Designing the database schema to store job post information, It requires considering the necessary fields, relationships, and data organization.
+
    - [Task 1.2: Implement an API endpoint for fetching all job posts](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/17)
+     - Points: 3
+     - Developing an API endpoint to retrieve all job posts from the database. It requires integrating with the database and providing the necessary data to the frontend.
+
    - [Task 1.3: Build the UI for the job browsing page](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/18)
+     - Points: 2
+     - Designing and implementing the user interface for the job browsing page. It includes displaying job posts, filtering options, and providing a seamless browsing experience for candidates.
+
    - [Task 1.4: Implement an API endpoint for fetching individual job posts](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/19)
+     - Points: 2
+     - Developing an API endpoint to retrieve individual job posts based on specific criteria. It requires querying the database and providing the necessary data to the frontend.
+
    - [Task 1.5: Build the UI for individual job posts](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/20)
+     - Points: 3
+     - Designing and implementing the user interface for individual job posts. It requires displaying detailed job information, application options, and a user-friendly layout.
+
    - [Task 1.6: Integrate the backend API with the frontend interface](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/21)
+     - Points: 3
+     - Integrating the backend API with the frontend interface to ensure smooth communication and data retrieval. It requires handling API requests and responses effectively.
 
 2. [As an employer, I want to create and manage job postings so that I can get applications from interested candidates.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/32)
 
