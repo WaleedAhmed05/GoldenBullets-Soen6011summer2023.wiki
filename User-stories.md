@@ -63,34 +63,34 @@
 
 3. [As a candidate, I want to apply to job postings and be notified if I am selected so that I can track my application status.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/33)
 
-   - Description: 
-   - Points: 
-   - Risks: 
-   - Priority:
+   - Description: This user story focuses on allowing candidates to apply to job postings and receive notifications about their application status.
+   - Points: 15
+   - Risks: Risks may include difficulties in implementing an efficient application submission process or potential issues with integrating notification systems.
+   - Priority: High
 
    - [Task 3.1: Design the application form for candidates to submit their job applications](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/34)
-     - Points: 
-     -
+     - Points: 2
+     - Designing the user interface for the job application form. It is relatively straightforward and doesn't require significant effort or complexity.
 
    - [Task 3.2: Implement an API endpoint to receive and process job applications](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/35)
-     - Points: 
-     -
+     - Points: 3
+     - Developing the backend logic to handle incoming job applications. It requires integrating the API endpoint with the existing system and processing the data sent by candidates.
 
    - [Task 3.3: Store the submitted job applications in a database](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/36)
-     - Points: 
-     -
+     - Points: 3
+     - Setting up the database schema and implementing the necessary logic to store the job applications securely. It requires attention to data integrity and database management.
 
    - [Task 3.4: Build a notification system to notify candidates about their application status](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/37)
-     - Points: 
-     -
+     - Points: 2
+     - Implementing a notification system that sends updates to candidates regarding their application status. It involves integrating with notification services or building a custom solution.
 
    - [Task 3.5: Implement an API endpoint to track application status](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/38)
-     - Points: 
-     -
+     - Points: 2
+     - Developing an API endpoint that allows candidates to track the status of their job applications. It requires querying the database and providing the necessary information to the candidates.
 
    - [Task 3.6: Develop a user interface for candidates to view and track their application status](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/39)
-     - Points: 
-     -
+     - Points: 3
+     - Creating a user-friendly interface for candidates to view and track the status of their job applications. It requires designing and implementing UI components and integrating with the backend API.
 
 
 4. [As a candidate, I want to create and manage my profile so that I can present my academic and work experiences to potential employers.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/22)
