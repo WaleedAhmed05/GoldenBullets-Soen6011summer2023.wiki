@@ -119,7 +119,7 @@
 
 
 ## Basic Features
-1. As a candidate/employer/administrator, I want to sign up and login using my Google account so that I do not have to manage another set of username/password for this website.
+1. [As a candidate/employer/administrator, I want to sign up and login using my Google account so that I do not have to manage another set of username/password for this website.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/50)
    - Description: This user story focuses on enabling users to sign up and log in using their Google accounts, providing a convenient and secure authentication method.
    - Points: 5
    - Risks: Potential risks include challenges in implementing the Google Sign-In API, handling user data synchronization, ensuring secure authentication, and achieving a seamless user experience during the sign-in process.
@@ -133,21 +133,21 @@
      - Points: 3
      - Creating the frontend components and user interface for the OAuth login feature, allowing users to initiate the sign-in process and authenticate with their Google accounts.
 
-2. As an administrator, I want to be able to view and manage all data (users, postings, applications) on the system so that I can quickly resolve any issues/questions from the users.
+2. [As an administrator, I want to be able to view and manage all data (users, postings, applications) on the system so that I can quickly resolve any issues/questions from the users.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/57)
    - Description: This user story focuses on providing administrators with the ability to access and manage all data on the system, including user information, job postings, and job applications.
    - Points: 8
    - Risks: Potential risks include implementing secure access control mechanisms to ensure data confidentiality, handling large volumes of data efficiently, and implementing a user-friendly interface for data management. 
    - Priority: Medium
 
-   - [Task 6.1: Implement user data management functionality ]()
+   - [Task 6.1: Implement user data management functionality ](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/58)
      - Points: 3
      - Developing the necessary backend logic and database queries to manage user data, including viewing, updating, and deleting user information.
 
-   - [Task 6.2: Implement job posting management functionality]()
+   - [Task 6.2: Implement job posting management functionality](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/59)
      - Points: 3 
      - Implementing the backend logic and database queries to manage job postings, including creating, editing, and deleting job postings.
 
-   - [Task 6.3: Implement job application management functionality]()
+   - [Task 6.3: Implement job application management functionality](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/60)
      - Points: 2
      - Developing the backend logic and database queries to manage job applications, including viewing, approving, and rejecting applications.
 
