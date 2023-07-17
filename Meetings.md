@@ -102,23 +102,42 @@ During the meeting, we discussed the doubts and questions raised during the POD 
 - Reorganize our GitHub repository according to the requested structure, ensuring a logical and easily navigable organization of folders and files.
 - Review and ensure completion of all the requirements for Sprint 1 before the submission deadline, addressing any outstanding tasks or modifications.
 
+
+
+
 ## GoldenBullets_Sprint2_01_13-July-2023
 > **Meeting type:** Online  
 > **Meeting Duration:** ~1 hour 
 > **Attendees:** All group members
 
+
 ### Agenda
+1. Grading scheme of sprint 2 discussion and clarification
+2. Discussion on Story description, Points, Risks, and Priority
+3. Assignment of points to tasks and user stories
+4. Planning for hands-on implementation of tasks and user stories
+5. Discussion on project structure and approach
 
 
 ### Meeting Summary
-
+After the Sprint 1 demo, we held a meeting to prepare for Sprint 2. The grading scheme was discussed in detail, ensuring that everyone had a clear understanding of the criteria. We then proceeded to discuss the Story description, Points, Risks, and Priority for each user story. To assign points to tasks and user stories, we utilized the "Planning Poker" technique. Each team member chose a number within the range of 1-3, representing the level of effort or complexity. We limited the range to make decision-making easier, categorizing the points as easy, moderate, or hard. Based on the estimates provided, we assigned the points to the tasks and user stories, taking into consideration the associated risks and overall priority. The priority was set as high, medium, or low based on the risks and points assigned. Additionally, we discussed the plan to start implementing the tasks and user stories and shared ideas regarding the project structure.
 
 ### Action Items
-
-
+-[Start hands-on implementation of assigned tasks and user stories]:[All members][Next meeting]
+-[Set up the environment and project on each team member's system]:[All members][Next meeting]
 
 ### Decisions Made
+- Points were assigned to tasks and user stories using the "Planning Poker" technique, with numbers in the range of 1-3 representing the level of effort or complexity.
+- The team categorized the points as easy, moderate, or hard based on the assigned numbers.
+- Risks associated with each user story and the project as a whole were discussed to determine the priority.
+- Priority for each user story was set as high or medium based on the risks and points assigned.
+- Implementation of tasks and user stories will begin following the meeting.
+- Ideas regarding the project structure were shared and discussed.
 
 
 ### Next Steps
+- Start working on the assigned tasks and user stories.
+- Set up the development environment and project on individual systems.
+
+
 
