@@ -95,26 +95,26 @@
 
 4. [As a candidate, I want to create and manage my profile so that I can present my academic and work experiences to potential employers.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/22)
 
-   - Description: 
-   - Points: 
-   - Risks: 
-   - Priority:
+   - Description: This user story involves providing candidates with the ability to create and manage their profiles, showcasing their academic and work experiences.
+   - Points: 10
+   - Risks: Risks may include challenges in designing a user-friendly profile creation form or potential privacy concerns in handling profile data.
+   - Priority: Medium
 
    - [Task 4.1: Create a database schema for storing profile information](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/23)
-     - Points: 
-     -
+     - Points: 2
+     - Designing the database schema to store candidate profile information. It requires considering the necessary fields, relationships, and data organization.
 
    - [Task 4.2: Create a function in the database for editing profile information](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/24)
-     - Points: 
-     -
+     - Points: 3
+     - Developing the database function or logic to handle profile information editing. It ensures that candidates can update their profile details securely and efficiently.
 
    - [Task 4.3: Implement an API endpoint for fetching potential employers](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/25)
-     - Points: 
-     -
+     - Points: 2
+     - Developing an API endpoint that allows candidates to fetch information about potential employers. It requires integrating with relevant data sources and providing the necessary information to candidates.
 
    - [Task 4.4: Implement a UI to fetch the profile from the database and present it to assigned employers](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/26)
-     - Points: 
-     -
+     - Points: 3
+     - Developing the user interface to display candidate profiles to assigned employers. It requires fetching the relevant profile data from the database and presenting it in a visually appealing manner.
 
 
 
