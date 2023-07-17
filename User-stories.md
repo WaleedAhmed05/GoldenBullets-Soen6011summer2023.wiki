@@ -35,27 +35,87 @@
 
 2. [As an employer, I want to create and manage job postings so that I can get applications from interested candidates.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/32)
 
+   - Description: This user story involves enabling employers to create and manage job postings on the platform.
+   - Points: 12
+   - Risks: Risks may include challenges in implementing a user-friendly job posting form or potential security vulnerabilities in handling job posting data.
+   - Priority: Medium
+
    - [Task 2.1: Design the UI of job posting form](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/27)
+     - Points: 2
+     - Designing the user interface for the job posting form. It requires considering the input fields, validation, and overall user experience.
+
    - [Task 2.2: Develop the backend logic for job posting functionality](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/28)
+     - Points: 3
+     - Developing the server-side logic to handle job posting functionality. It requires integrating with the database, managing authentication, and implementing the necessary business logic.
+
    - [Task 2.3: Create the UI for employers to view and manage their posted jobs](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/29)
+     - Points: 3
+     - Designing the user interface for employers to view and manage the job postings they have created. It requires considering the navigation, filtering, and presentation of job postings.
+
    - [Task 2.4: Develop application tracking](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/30)
+     - Points: 2
+     - Developing the functionality to track job applications received from candidates. It may include creating a dashboard or interface for employers to monitor application progress.
+
    - [Task 2.5: Implement a notification system to inform employers about new applications or updates on their job postings](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/31)
+     - Points: 2
+     - Implementing a notification system that sends updates to employers regarding new applications or changes to their job postings. It helps employers stay informed about candidate activities.
+
 
 3. [As a candidate, I want to apply to job postings and be notified if I am selected so that I can track my application status.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/33)
 
+   - Description: 
+   - Points: 
+   - Risks: 
+   - Priority:
+
    - [Task 3.1: Design the application form for candidates to submit their job applications](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/34)
+     - Points: 
+     -
+
    - [Task 3.2: Implement an API endpoint to receive and process job applications](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/35)
+     - Points: 
+     -
+
    - [Task 3.3: Store the submitted job applications in a database](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/36)
+     - Points: 
+     -
+
    - [Task 3.4: Build a notification system to notify candidates about their application status](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/37)
+     - Points: 
+     -
+
    - [Task 3.5: Implement an API endpoint to track application status](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/38)
+     - Points: 
+     -
+
    - [Task 3.6: Develop a user interface for candidates to view and track their application status](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/39)
+     - Points: 
+     -
+
 
 4. [As a candidate, I want to create and manage my profile so that I can present my academic and work experiences to potential employers.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/22)
 
+   - Description: 
+   - Points: 
+   - Risks: 
+   - Priority:
+
    - [Task 4.1: Create a database schema for storing profile information](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/23)
+     - Points: 
+     -
+
    - [Task 4.2: Create a function in the database for editing profile information](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/24)
+     - Points: 
+     -
+
    - [Task 4.3: Implement an API endpoint for fetching potential employers](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/25)
+     - Points: 
+     -
+
    - [Task 4.4: Implement a UI to fetch the profile from the database and present it to assigned employers](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/26)
+     - Points: 
+     -
+
 
 
 ## Basic Features
