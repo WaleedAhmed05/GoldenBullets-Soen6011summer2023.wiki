@@ -107,7 +107,7 @@ During the meeting, we discussed the doubts and questions raised during the POD 
 
 ## GoldenBullets_Sprint2_01_13-July-2023
 > **Meeting type:** Online  
-> **Meeting Duration:** ~1 hour 
+> **Meeting Duration:** ~1 hour <br>
 > **Attendees:** All group members
 
 
@@ -123,7 +123,7 @@ During the meeting, we discussed the doubts and questions raised during the POD 
 After the Sprint 1 demo, we held a meeting to prepare for Sprint 2. The grading scheme was discussed in detail, ensuring that everyone had a clear understanding of the criteria. We then proceeded to discuss the Story description, Points, Risks, and Priority for each user story. To assign points to tasks and user stories, we utilized the "Planning Poker" technique. Each team member chose a number within the range of 1-3, representing the level of effort or complexity. We limited the range to make decision-making easier, categorizing the points as easy, moderate, or hard. Based on the estimates provided, we assigned the points to the tasks and user stories, taking into consideration the associated risks and overall priority. The priority was set as high, medium, or low based on the risks and points assigned. Additionally, we discussed the plan to start implementing the tasks and user stories and shared ideas regarding the project structure.
 
 ### Action Items
--[Start hands-on implementation of assigned tasks and user stories]:[All members][Next meeting]
+-[Start hands-on implementation of assigned tasks and user stories]:[All members][Next meeting]<br>
 -[Set up the environment and project on each team member's system]:[All members][Next meeting]
 
 ### Decisions Made
