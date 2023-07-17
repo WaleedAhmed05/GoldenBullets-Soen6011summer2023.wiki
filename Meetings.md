@@ -101,3 +101,24 @@ During the meeting, we discussed the doubts and questions raised during the POD 
 - Add tasks for each user story as issues in our GitHub repository, ensuring they are clearly defined and assigned.
 - Reorganize our GitHub repository according to the requested structure, ensuring a logical and easily navigable organization of folders and files.
 - Review and ensure completion of all the requirements for Sprint 1 before the submission deadline, addressing any outstanding tasks or modifications.
+
+## GoldenBullets_Sprint2_01_13-July-2023
+> **Meeting type:** Online  
+> **Meeting Duration:** ~1 hour 
+> **Attendees:** All group members
+
+### Agenda
+
+
+### Meeting Summary
+
+
+### Action Items
+
+
+
+### Decisions Made
+
+
+### Next Steps
+
