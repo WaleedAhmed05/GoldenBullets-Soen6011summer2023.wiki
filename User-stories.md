@@ -152,11 +152,10 @@
      - Developing the backend logic and database queries to manage job applications, including viewing, approving, and rejecting applications.
 
 ## Additional Features
-1. As an employer, I want to be notified when there is a new application for my job posting so that I can review it as soon as possible.
-2. As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.
-3. As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.
-4. As a candidate, I want the option to save/bookmark job postings for future reference.
-5. As an employer, I want to receive notifications when candidates apply to my job postings, so that I can review and evaluate their applications promptly.
+1. As an employer, I want to be notified when there is a new application for my job posting so that I can review and evaluate their applications promptly.
+2. As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.
+3. As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.
+4. As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.
+5. As a candidate, I want the option to save/bookmark job postings for future reference.
 6. As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.
 7. As an employer, I want to shortlist/bookmark potential candidates so that I can contact them later if need be.
-8. As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.
