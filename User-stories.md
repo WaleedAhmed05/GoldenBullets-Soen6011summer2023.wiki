@@ -220,18 +220,23 @@
      - Points: 
      - 
 6. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.]()
-   - Description: 
-   - Points:
-   - Risks: 
-   - Priority: 
+   - Description: his user story focuses on providing employers with the ability to browse candidates' profiles and portfolios based on their skills and qualifications. Employers can search for potential candidates who may not have applied for a specific job posting but possess the desired skills and experiences.
+   - Points: 8 
+   - Risks: Risks may include challenges in implementing an efficient search and filtering mechanism for candidate profiles based on skills. There is also a risk of potential complexities in integrating with the database and ensuring data accuracy.
+   - Priority: Medium
 
-   - [Task 12.1: ]()
-     - Points: 
-     - 
+   - [Task 12.1: Design UI components for browsing candidate profiles]()
+     - Points: 2
+     - Design the user interface components that allow employers to search and browse candidate profiles based on skills and qualifications.
 
-   - [Task 12.2: ]()
-     - Points: 
-     - 
+   - [Task 12.2:  Implement backend logic for searching and filtering candidate profiles]()
+     - Points: 3
+     - Develop the backend logic to process the search and filtering criteria and retrieve candidate profiles that match the specified skills and qualifications.
+
+   - [Task 12.3:  Integrate with candidate portfolio data]()
+     - Points: 3
+     - Integrate the system with candidate portfolios, ensuring that the relevant skills and qualifications are extracted and searchable by employers.
+
 7. [As an employer, I want to shortlist/bookmark potential candidates so that I can contact them later if need be.]()
    - Description: 
    - Points:
