@@ -152,10 +152,95 @@
      - Developing the backend logic and database queries to manage job applications, including viewing, approving, and rejecting applications.
 
 ## Additional Features
-1. As an employer, I want to be notified when there is a new application for my job posting so that I can review and evaluate their applications promptly.
-2. As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.
-3. As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.
-4. As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.
-5. As a candidate, I want the option to save/bookmark job postings for future reference.
-6. As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.
-7. As an employer, I want to shortlist/bookmark potential candidates so that I can contact them later if need be.
+1. [As an employer, I want to be notified when there is a new application for my job posting so that I can review and evaluate their applications promptly.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/61)
+   - Description: This user story focuses on implementing a notification system that alerts employers when a new application is submitted for their job posting.
+   - Points: 5
+   - Risks: Potential risks include delays in implementing the notification system or issues with integrating it with the job posting and application processes.
+   - Priority: Medium
+
+   - [Task 7.1: Implement notification system for new job applications](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/62)
+     - Points: 2
+     - Develop the backend functionality to send notifications to employers when a new job application is received.
+
+   - [Task 7.2: Integrate notification system with job posting and application processes](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/63)
+     - Points: 3
+     - Integrate the notification system with the job posting and application modules to trigger notifications when a new application is submitted.
+
+2. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.]()
+   - Description: 
+   - Points:
+   - Risks: 
+   - Priority: 
+
+   - [Task 8.1: ]()
+     - Points: 
+     - 
+
+   - [Task 8.2: ]()
+     - Points: 
+     - 
+3. [As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.]()
+   - Description: 
+   - Points:
+   - Risks: 
+   - Priority: 
+
+   - [Task 9.1: ]()
+     - Points: 
+     - 
+
+   - [Task 9.2: ]()
+     - Points: 
+     - 
+4. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.]()
+   - Description: 
+   - Points:
+   - Risks: 
+   - Priority: 
+
+   - [Task 10.1: ]()
+     - Points: 
+     - 
+
+   - [Task 10.2: ]()
+     - Points: 
+     - 
+5. [As a candidate, I want the option to save/bookmark job postings for future reference.]()
+   - Description: 
+   - Points:
+   - Risks: 
+   - Priority: 
+
+   - [Task 11.1: ]()
+     - Points: 
+     - 
+
+   - [Task 11.2: ]()
+     - Points: 
+     - 
+6. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.]()
+   - Description: 
+   - Points:
+   - Risks: 
+   - Priority: 
+
+   - [Task 12.1: ]()
+     - Points: 
+     - 
+
+   - [Task 12.2: ]()
+     - Points: 
+     - 
+7. [As an employer, I want to shortlist/bookmark potential candidates so that I can contact them later if need be.]()
+   - Description: 
+   - Points:
+   - Risks: 
+   - Priority: 
+
+   - [Task 13.1: ]()
+     - Points: 
+     - 
+
+   - [Task 13.2: ]()
+     - Points: 
+     - 
