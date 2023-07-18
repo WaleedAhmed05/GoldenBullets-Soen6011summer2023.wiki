@@ -153,11 +153,24 @@
 
 ## Additional Features
 
-2. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.]()
+1. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.]()
    - Description: This user story focuses on enabling candidates to receive notifications when new job postings matching their selected filters are posted.
    - Points: 6
    - Risks: Risks may include difficulties in integrating the notification system with the filtering functionality or potential issues with delivering timely notifications.
    - Priority: Medium
+
+   - [Task 7.1: ]()
+     - Points: 
+     - 
+
+   - [Task 7.2: ]()
+     - Points: 
+     - 
+2. [As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.]()
+   - Description: 
+   - Points:
+   - Risks: 
+   - Priority: 
 
    - [Task 8.1: ]()
      - Points: 
@@ -166,74 +179,61 @@
    - [Task 8.2: ]()
      - Points: 
      - 
-3. [As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.]()
-   - Description: 
-   - Points:
-   - Risks: 
-   - Priority: 
-
-   - [Task 9.1: ]()
-     - Points: 
-     - 
-
-   - [Task 9.2: ]()
-     - Points: 
-     - 
-4. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.]()
+3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.]()
    - Description: This user story focuses on providing candidates with the ability to filter job postings based on specific criteria, such as location, industry, or job title. Filtering options enhance the job search experience and help candidates find relevant job opportunities more efficiently.
    - Points: 5
    - Risks: Risks may include challenges in implementing efficient filtering mechanisms or potential performance issues when handling large datasets. There is also a risk of potential complexity in integrating multiple filtering criteria seamlessly.
    - Priority: High
 
-   - [Task 10.1: Design UI components for job posting filtering]()
+   - [Task 9.1: Design UI components for job posting filtering]()
      - Points: 2
      - Design the user interface components that allow candidates to specify their desired filtering criteria, such as location, industry, or job title.
 
-   - [Task 10.2: Implement backend logic for filtering job postings]()
+   - [Task 9.2: Implement backend logic for filtering job postings]()
      - Points: 3
      -  Develop the backend logic to process the filtering criteria and retrieve job postings that match the specified criteria.
 
-5. [As a candidate, I want the option to save/bookmark job postings for future reference.]()
+4. [As a candidate, I want the option to save/bookmark job postings for future reference.]()
    - Description: 
    - Points:
    - Risks: 
    - Priority: 
 
-   - [Task 11.1: ]()
+   - [Task 10.1: ]()
      - Points: 
      - 
 
-   - [Task 11.2: ]()
+   - [Task 10.2: ]()
      - Points: 
      - 
-6. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.]()
+5. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.]()
    - Description: his user story focuses on providing employers with the ability to browse candidates' profiles and portfolios based on their skills and qualifications. Employers can search for potential candidates who may not have applied for a specific job posting but possess the desired skills and experiences.
    - Points: 8 
    - Risks: Risks may include challenges in implementing an efficient search and filtering mechanism for candidate profiles based on skills. There is also a risk of potential complexities in integrating with the database and ensuring data accuracy.
    - Priority: Medium
 
-   - [Task 12.1: Design UI components for browsing candidate profiles]()
+   - [Task 11.1: Design UI components for browsing candidate profiles]()
      - Points: 2
      - Design the user interface components that allow employers to search and browse candidate profiles based on skills and qualifications.
 
-   - [Task 12.2:  Implement backend logic for searching and filtering candidate profiles]()
+   - [Task 11.2:  Implement backend logic for searching and filtering candidate profiles]()
      - Points: 3
      - Develop the backend logic to process the search and filtering criteria and retrieve candidate profiles that match the specified skills and qualifications.
 
-   - [Task 12.3:  Integrate with candidate portfolio data]()
+   - [Task 11.3:  Integrate with candidate portfolio data]()
      - Points: 3
      - Integrate the system with candidate portfolios, ensuring that the relevant skills and qualifications are extracted and searchable by employers.
 
-7. [As an employer, I want to shortlist/bookmark potential candidates so that I can contact them later if need be.]()
+6. [As an employer, I want to shortlist/bookmark potential candidates so that I can contact them later if need be.]()
    - Description: 
    - Points:
    - Risks: 
    - Priority: 
 
-   - [Task 13.1: ]()
+   - [Task 12.1: ]()
      - Points: 
      - 
 
-   - [Task 13.2: ]()
+   - [Task 12.2: ]()
      - Points: 
      - 
