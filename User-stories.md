@@ -152,19 +152,6 @@
      - Developing the backend logic and database queries to manage job applications, including viewing, approving, and rejecting applications.
 
 ## Additional Features
-1. [As an employer, I want to be notified when there is a new application for my job posting so that I can review and evaluate their applications promptly.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/61)
-   - Description: This user story focuses on implementing a notification system that alerts employers when a new application is submitted for their job posting.
-   - Points: 5
-   - Risks: Potential risks include delays in implementing the notification system or issues with integrating it with the job posting and application processes.
-   - Priority: Medium
-
-   - [Task 7.1: Implement notification system for new job applications](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/62)
-     - Points: 2
-     - Develop the backend functionality to send notifications to employers when a new job application is received.
-
-   - [Task 7.2: Integrate notification system with job posting and application processes](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/63)
-     - Points: 3
-     - Integrate the notification system with the job posting and application modules to trigger notifications when a new application is submitted.
 
 2. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.]()
    - Description: This user story focuses on enabling candidates to receive notifications when new job postings matching their selected filters are posted.
