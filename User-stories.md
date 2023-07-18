@@ -104,7 +104,7 @@
      - Points: 2
      - Designing the database schema to store candidate profile information. It requires considering the necessary fields, relationships, and data organization.
 
-   - [Task 4.2: Create a function in the database for editing profile information](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/24)
+   - [Task 4.2: Implement Candidate profile management functionality](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/24)
      - Points: 3
      - Developing the database function or logic to handle profile information editing. It ensures that candidates can update their profile details securely and efficiently.
 
