@@ -224,6 +224,14 @@
      - Points: 3
      - Integrate the system with candidate portfolios, ensuring that the relevant skills and qualifications are extracted and searchable by employers.
 
+   - [Task 11.4:  Shortlist/bookmark potential candidates]()
+     - Points: 3
+     - Add the backend logic to bookmark potential candidates
+
+   - [Task 11.5:  Invite candidates to apply for job post]()
+     - Points: 3
+     - Add the backend logic to invite potential candidates to apply for the job post
+
 6. [As an employer, I want to shortlist/bookmark potential candidates so that I can contact them later if need be.]()
    - Description: 
    - Points:
