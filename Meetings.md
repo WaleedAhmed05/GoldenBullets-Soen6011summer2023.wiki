@@ -141,8 +141,8 @@ After the Sprint 1 demo, we held a meeting to prepare for Sprint 2. The grading 
 
 
 ## GoldenBullets_Sprint2_02_17-July-2023
-> **Meeting type:** In Person
-> **Meeting Duration:** 55 minutes<br>
+> **Meeting type:** In Person  <br>
+> **Meeting Duration:** 55 minutes <br>
 > **Attendees:** All group members
 
 
@@ -179,8 +179,8 @@ Though the Sprint 3 document was not yet available, we held discussions about it
 
 
 ## GoldenBullets_Sprint2_03_19-July-2023
-> **Meeting type:** In Person
-> **Meeting Duration:** 47 minutes<br>
+> **Meeting type:** In Person  <br>
+> **Meeting Duration:** 47 minutes <br>
 > **Attendees:** All group members
 
 
@@ -194,10 +194,7 @@ Though the Sprint 3 document was not yet available, we held discussions about it
 
 ### Meeting Summary
 During this meeting, we conducted a comprehensive review of our hands-on implementation progress for the tasks and user stories. We addressed any issues or doubts encountered during the implementation to provide support and assistance to each other.
-
-We collectively evaluated if the requirements for Sprint 2 have been met and successfully closed. It was confirmed that the necessary tasks for user story 1 were completed and closed successfully, and for user story 2, 3 out of 5 tasks have been closed, indicating significant progress. 
-
-We quickly went through the provided requirements for Sprint 3 and discussed our approach and plan for testing to ensure a smooth and efficient process.
+We collectively evaluated if the requirements for Sprint 2 have been met and successfully closed. It was confirmed that the necessary tasks for user story 1 were completed and closed successfully, and for user story 2, 3 out of 5 tasks have been closed, indicating significant progress. Moreover, We quickly went through the provided requirements for Sprint 3 and discussed our approach and plan for testing to ensure a smooth and efficient process.
 
 ### Action Items
 - [Continuously collaborate and support each other to address any implementation issues and doubts]: [All members] [Next meeting]<br>
@@ -205,9 +202,9 @@ We quickly went through the provided requirements for Sprint 3 and discussed our
 - [Prepare for Sprint 3 and gather necessary resources]: [All members] [Next meeting]
 
 ### Decisions Made
-- We verified and closed user story 1 as it successfully met the requirements for Sprint 2.
-- We made substantial progress on user story 2, with 3 out of 5 tasks successfully completed and closed.
-- We support each other in addressing any implementation issues and doubts.
+- User story 1 has been verified and closed, meeting the requirements for Sprint 2 successfully.
+- Significant progress has been made on user story 2, with 3 out of 5 tasks completed and closed.
+- We are actively supporting each other in addressing any implementation issues and doubts.
 - We discussed the requirements for Sprint 3 and made preparations for the upcoming sprint.
 
 ### Next Steps
