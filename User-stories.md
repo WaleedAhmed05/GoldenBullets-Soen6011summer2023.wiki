@@ -171,10 +171,16 @@
      - Points: 3
      -  Develop the backend logic to process the filtering criteria and retrieve job postings that match the specified criteria.
 
-4. [As a candidate, I want the option to save/bookmark job postings for future reference.]()
+   - [Task 9.3: Implement backend logic to save/bookmark job postings]()
+     - Points: 3
+     -  Develop the backend logic to save/bookmark job postings
 
-5. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.]()
-   - Description: his user story focuses on providing employers with the ability to browse candidates' profiles and portfolios based on their skills and qualifications. Employers can search for potential candidates who may not have applied for a specific job posting but possess the desired skills and experiences.
+   - [Task 9.4: Design UI components to save/bookmark job postings]()
+     - Points: 3
+     - Design the user interface components that allow candidates to bookmark filtered job postings
+
+4. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.]()
+   - Description: This user story focuses on providing employers with the ability to browse candidates' profiles and portfolios based on their skills and qualifications. Employers can search for potential candidates who may not have applied for a specific job posting but possess the desired skills and experiences.
    - Points: 8 
    - Risks: Risks may include challenges in implementing an efficient search and filtering mechanism for candidate profiles based on skills. There is also a risk of potential complexities in integrating with the database and ensuring data accuracy.
    - Priority: Medium
@@ -198,5 +204,3 @@
    - [Task 11.5:  Invite candidates to apply for job post]()
      - Points: 3
      - Add the backend logic to invite potential candidates to apply for the job post
-
-6. [As an employer, I want to shortlist/bookmark potential candidates so that I can contact them later if need be.]()
