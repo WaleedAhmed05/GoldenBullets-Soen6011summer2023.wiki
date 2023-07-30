@@ -1,0 +1,156 @@
+**User Acceptance tests**
+
+## Test suite 1
+### [Test suite of User Story 1: As a candidate, I want to browse available job posts on the website so that I can find potential jobs I might be interested in. ](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/87)
+
+#### Test Case 1: Verify that the job posts page is accessible
+
+    Description: Ensure that candidates can access the page displaying available job posts.
+    Steps:
+       1.1 Navigate to the website's home page.
+       1.2 Click on the "Job Posts" or "Browse Jobs" link/button.
+    Expected Result: The page with a list of job posts should be displayed.
+
+#### Test Case 2: Verify that job posts are displayed correctly
+
+    Description: Ensure that job posts are correctly listed with relevant information.
+    Steps:
+        2.1 Navigate to the job posts page.
+        2.2 Check if each job post contains details such as job title, company name, location, and posted date.
+    Expected Result: Each job post should display the necessary information clearly.
+    
+#### Test Case 3: Verify that job posts can be filtered
+
+    Description: Ensure that candidates can filter job posts based on different criteria.
+    Steps:
+        3.1 Navigate to the job posts page.
+        3.2 Apply various filters, such as location, job type, or category.
+    Expected Result: The job posts displayed should match the applied filters.
+    
+#### Test Case 4: Verify that candidates can view job details
+
+    Description: Ensure that candidates can view the full details of a specific job post.
+    Steps:
+        4.1 Navigate to the job posts page.
+        4.2 Click on a specific job post from the list.
+    Expected Result: The detailed job description and application process should be displayed.
+
+## Test suite 2
+### [Test suite of User Story 2: As an employer, I want to create and manage job postings so that I can get applications from interested candidates ](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/88)
+
+#### Test Case 1: Verify that the employer can create a new job post
+
+        Description: Test the process of creating a new job post by an employer.
+        Steps:
+            1.1 Log in to the employer account.
+            1.2 Navigate to the "Create New Job Post" section/page.
+            1.3 Fill in the required job details and submit the form.
+        Expected Result: The new job post should be successfully created and visible on the job posts page.
+
+#### Test Case 2: Verify that the employer can edit a job post
+
+        Description: Test the ability of the employer to edit an existing job post.
+        Steps:
+            2.1 Log in to the employer account.
+            2.2 Navigate to the "Manage Job Posts" or "Edit Job Post" section/page.
+            2.3 Select a job post to edit and make necessary changes.
+            2.4 Save the changes.
+        Expected Result: The changes should be successfully saved and reflected in the job post details.
+
+#### Test Case 3: Verify that the employer can close a job post
+
+        Description: Test the process of closing a job post when it is no longer open for applications.
+        Steps:
+            3.1 Log in to the employer account.
+            3.2 Navigate to the "Manage Job Posts" or "Edit Job Post" section/page.
+            3.3 Select a job post to close.
+            3.4 Mark the job post as closed or set an end date.
+        Expected Result: The job post should be marked as closed and no longer visible to candidates.
+
+#### Test Case 4: Verify that the employer can receive candidate applications
+
+        Description: Test the process of receiving candidate applications for a job post.
+        Steps:
+            4.1 Log in to the employer account.
+            4.2 Navigate to the "Applications" or "Candidates" section.
+            4.3 Check for received applications related to a specific job post.
+        Expected Result: The employer should see the list of candidates who have applied for the job.
+
+## Test suite 3
+### [Test suite of User story 3: As a candidate, I want to apply to job postings and be notified if I am selected so that I can track my application status. ](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/94)
+
+**Test Suite for Task 3.1: Design the application form for candidates to submit their job applications**
+
+#### Test Case 1: Verify that the application form is accessible to candidates
+
+        Description: Ensure that candidates can access the application form to submit their job applications.
+            Steps:
+                1.1 Navigate to the job application section of the website.
+                1.2 Check if the application form is displayed.
+            Expected Result: The application form should be accessible to candidates.
+
+#### Test Case 2: Verify that the application form fields are appropriate
+
+        Description: Ensure that the application form contains the necessary fields for candidates to provide relevant information.
+            Steps:
+                2.1 Access the application form.
+                2.2 Check for fields like name, contact information, resume upload, cover letter, etc.
+            Expected Result: The application form should have relevant and appropriately labeled fields.
+
+**Test Suite for Task 3.2: Implement an API endpoint to receive and process job applications**
+
+#### Test Case 3: Verify that the API endpoint is functional
+        
+        Description: Test the API endpoint designed to receive job applications from candidates.
+            Steps:
+                3.1 Send a sample job application request to the API endpoint.
+                3.2 Check the response status code and any error messages.
+            Expected Result: The API should respond with a success status code, indicating successful application submission.
+
+**Test Suite for Task 3.3: Store the submitted job applications in a database**
+
+#### Test Case 4: Verify that job applications are stored in the database
+
+        Description: Check that the job applications submitted by candidates are successfully stored in the database.
+            Steps:
+                4.1 Submit a job application through the application form.
+                4.2 Verify the database records to ensure the application details are stored.
+            Expected Result: The job application details should be correctly saved in the database.
+
+**Test Suite for Task 3.4: Build a notification system to notify candidates about their application status**
+
+#### Test Case 5: Verify that candidates receive notifications for application status
+
+        Description: Test the notification system to ensure candidates are notified about their application status.
+            Steps:
+                5.1 Submit a job application.
+                5.2 Check if the candidate receives a notification when their application status changes (selected or rejected).
+            Expected Result: Candidates should receive timely notifications about their application status changes.
+
+**Test Suite for Task 3.5: Implement an API endpoint to track application status**
+
+#### Test Case 6: Verify that the API endpoint for tracking application status is functional
+        
+        Description: Test the API endpoint designed to provide application status information to candidates.
+            Steps:
+                6.1 Send a request to the API endpoint to retrieve application status.
+                6.2 Check the response status code and any relevant information.
+            Expected Result: The API should respond with the application status for the given candidate.
+
+**Test Suite for Task 3.6: Develop a user interface for candidates to view and track their application status**
+
+#### Test Case 7: Verify that candidates can access the application status interface
+
+        Description: Ensure that candidates can access the user interface to view and track their application status.
+            Steps:
+                7.1 Navigate to the candidate dashboard or application status page.
+                7.2 Check if the application status interface is accessible.
+            Expected Result: Candidates should be able to access the application status interface.
+
+#### Test Case 8: Verify that the application status is displayed accurately
+
+        Description: Check that the application status shown in the interface matches the actual status.
+            Steps:
+                8.1 Access the application status interface.
+                8.2 Verify that the displayed status matches the status recorded in the database.
+            Expected Result: The application status displayed to the candidate should be accurate.
