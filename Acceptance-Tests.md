@@ -154,3 +154,42 @@
                 8.1 Access the application status interface.
                 8.2 Verify that the displayed status matches the status recorded in the database.
             Expected Result: The application status displayed to the candidate should be accurate.
+
+## Test suite 4
+### [Test suite of User story 7: As an employer, I want to be notified when there is a new application for my job posting so that I can review and evaluate their applications promptly ](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/95)
+
+**Test Suite for Task 7.1: Implement notification system for new job applications**
+
+#### Test Case 1: Verify that the notification system is functional
+
+        Description: Test the notification system to ensure it can send notifications to employers when a new job application is received.
+            Steps:
+                1.1 Simulate a new job application submission.
+                1.2 Check if the employer receives a notification for the new application.
+            Expected Result: The employer should receive a notification indicating a new application.
+
+#### Test Case 2: Verify that the notification content is accurate
+
+        Description: Check that the notification content provides relevant information about the new job application.
+            Steps:
+                2.1 Submit a new job application.
+                2.2 Examine the notification received by the employer.
+            Expected Result: The notification should contain details such as candidate name, job title, and application date.
+
+#### Test Case 3: Verify that notifications are delivered promptly
+
+        Description: Ensure that notifications for new job applications are delivered to employers promptly.
+            Steps:
+                3.1 Submit multiple new job applications at different times.
+                3.2 Monitor the delivery of notifications to employers.
+            Expected Result: Employers should receive notifications in a timely manner after each new job application is submitted.
+
+**Test Suite for Task 7.2: Integrate notification system with job posting and application processes**
+
+#### Test Case 4: Verify integration between job posting and notification system
+
+        Description: Test that the notification system is triggered when a candidate submits a new job application.
+            Steps:
+                4.1 Submit a new job application as a candidate.
+                4.2 Confirm that the notification system is triggered and notifies the employer about the new application.
+            Expected Result: The employer should receive a notification when a new job application is submitted.
