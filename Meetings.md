@@ -221,22 +221,43 @@ We collectively evaluated if the requirements for Sprint 2 have been met and suc
 
 
 ### Agenda
-1. 
+1. Discuss and clarify the tasks required for Sprint 3 documentation.
+2. Review the progress on User Story 3 and 4 (the core features for Sprint 3) implementation and address any doubts or challenges encountered during development.
+3. Review and align with the testing requirements for Sprint 3 to ensure we are aligned with the expectations now that the related description has been released.
+4. Provide an update on the unit tests for models and plan for testing API endpoints.
+5. Assign tasks for testing, User Story 2, User Story 3, User Story 4, and additional features, and set up the development environment.
+6. Create issues related to testing to facilitate linking with related pull requests.
 
 
 ### Meeting Summary
+In our first meeting for Sprint 3, we reviewed the grading scheme and requirements to ensure we are aligned with the expectations for this sprint. Our focus for this sprint will be on two core user stories, User Story 3 and User Story 4, along with testing. During the meeting, we discussed and addressed any doubts or challenges encountered during the development of these core features.
 
+Regarding testing, we emphasized its significance as a vital part of the project, even though it might not be visible in the final product. To ensure a robust application, we allocated dedicated time for testing, and we have already initiated testing efforts from the previous sprint. With the release of the grading scheme description, we thoroughly reviewed it to ensure our alignment with the requirements and address any specific points mentioned.
+
+We received an update on the progress of the additional features and had an open discussion about their current status.
+
+For the assigned tasks, the team will work on implementing User Story 3, and 4, alongside the User Story 2 and additional features. Moreover, we will focus on testing. We will set up the development environment and create issues related to testing to better manage and track the testing process.
 
 ### Action Items
-- []: [] []<br>
-- [Continue progress on hands-on implementation of remaining tasks of the core features]: [All members] [Next meeting]
-- []: [All members] [Next meeting]
+- [Continue progress on hands-on implementation of User Story 2, 3, and 4, and additional features]: [All members, specifically Simon, Yugansh, Nastaran, and Dina] [Next meeting]<br>
+- [Continue work on testing and unit test API endpoints]: [All members, specifically Waleed] [Next meeting]
+- [Set up the development environment and create related issues for testing]: [All members, specifically Sadman] [Next meeting]
+- [Check the Sprint 3 grading scheme]: [All members] [Next meeting]
 
 ### Decisions Made
-- 
+- The team will prioritize the implementation of core features User Story 3 and User Story 4 for Sprint 3.
+- Testing, including unit testing API endpoints, will receive high priority to ensure the application's robustness and functionality.
+- We will continue working on the unit tests and finalize them for this sprint.
+- The development environment will be set up.
+- We will create issues related to testing to facilitate better tracking and management of the testing process.
+- We will regularly check the Sprint 3 document and grading scheme to ensure alignment with the project requirements.
+- Continue working on the User Story 2 and additional features.
 
 ### Next Steps
-- 
+- The team will continue the hands-on implementation of User Story 3 and User Story 4, striving to meet the sprint's objectives.
+- Testing efforts will be actively continued and improved, with special focus on unit testing API endpoints.
+- The development environment will be effectively utilized to ensure smooth progress in the development process.
+- The team will work on User Story 2 and additional features, while ensuring compliance with the requirements set forth in Sprint 3.
 
 
 
