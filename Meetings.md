@@ -318,19 +318,30 @@ Beyond the Sprint 3 grading scheme, we also discussed and planned the implementa
 
 
 ### Agenda
-1. 
+1. Review the results of the POD session with the TA and discuss her suggestions for enhancing the project beyond the grading scheme.
+2. Discuss the feedback received for User Story 3 and User Story 4.
+3. Evaluate the progress on UI development and plan for further enhancements.
+4. Review the testing progress.
 
 
 ### Meeting Summary
+In our third meeting for Sprint 3, we discussed the outcomes of the POD session with the TA and her suggestions for enhancing the project beyond the grading scheme. The TA acknowledged our efforts and confirmed that our implementation meets the criteria for Sprint 3. However, she advised us to focus on further enhancing the user interface to create a more polished product. Additionally, she encouraged us to continue working on the additional features, even though they extend beyond the scope of the Sprint 3 requirements.
 
+We evaluated the development progress for the user interface and planned for further improvements based on the TA's suggestions and the feedback we received.
+
+Regarding testing, we reviewed the progress made and addressed any issues encountered to ensure comprehensive test coverage for the application. We will continue adhering to the decisions made in the previous meeting and continue supporting each other in the implementation process.
 
 ### Action Items
-- []: [] []<br>
-- [Continue progress on hands-on implementation of remaining tasks of the core features]: [All members] [Next meeting]
-- []: [All members] [Next meeting]
+- [Implement the suggested enhancements for the user interface]: [All members] [Next meeting]<br>
+- [Continue progress on hands-on implementation of remaining tasks as discussed in the second meeting]: [All members] [Sprint 3 due date]
+- [Continuously address each other's doubts and provide assistance]: [All members] [Next meeting]
 
 ### Decisions Made
-- 
+- Focus on polishing and improving the user interface based on the TA's suggestions and feedback.
+- Continue working on the additional features even though they go beyond the Sprint 3 criteria.
 
 ### Next Steps
-- 
+- The team will finalize the remaining tasks for User Story 3 and User Story 4, ensuring they meet the project requirements.
+- Allocate time for polishing and implementing the suggested enhancements for the user interface.
+- Continue testing efforts and resolve any encountered issues to ensure comprehensive test coverage.
+- Continue collaborating and supporting each other to ensure the successful completion of Sprint 3.
