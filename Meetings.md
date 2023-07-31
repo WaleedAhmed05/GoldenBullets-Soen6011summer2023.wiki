@@ -268,26 +268,50 @@ For the assigned tasks, the team will work on implementing User Story 3, and 4, 
 
 
 ### Agenda
-1. 
+1. Discuss the approach for acceptance tests and have a discussion with the professor to find the best-suited approach.
+2. Review the progress on User Story 3 and 4 implementation.
+3. Troubleshoot any issues faced in the implementation of User Story 3 and 4 and provide assistance to each other.
+4. Ensure the continuous integration environment for testing is set up and prepare for tests.
+5. Review the grading scheme together to ensure we are aligned with the expectations for Sprint 3.
+6. Review the progress on User Story 2 and the integration of the notification feature and the additional features. ( Beyond the Sprint 3 grading scheme )
+7. Discuss and plan the implementation approach for the second base feature, which is the administrator's management functionalities. ( Beyond the Sprint 3 grading scheme ) 
 
 
 ### Meeting Summary
+During our second meeting for Sprint 3, we discussed the approach for acceptance tests and based on our discussion with the professor, we finalized the best-suited approach. We reviewed the updates on testing, ensuring that the continuous integration environment for testing was set up and prepared for tests.
 
+We evaluated the progress of User Story 3 and User Story 4 and identified User Story 3 as the one to be completed entirely, and User Story 4 as the one we aim to make significant progress on. We discussed and troubleshooted any issues faced in the implementation of User Story 3 and User Story 4, providing support and assistance to each other.
+
+Beyond the Sprint 3 grading scheme, we also discussed and planned the implementation approach for the second base feature, which is the administrator's management functionalities. We explored various approaches to ensure the smooth incorporation of these functionalities into the existing project. Additionally, we finalized User Story 2 and integrated the notification feature into it. 
 
 ### Action Items
-- []: [] []<br>
-- [Continue progress on hands-on implementation of remaining tasks of the core features]: [All members] [Next meeting]
-- []: [All members] [Next meeting]
+- [Work on acceptance testing and API testing]: [All members] [Sprint 3 due date]
+- [Complete User Story 3 and make significant progress on User Story 4]: [All members] [Sprint 3 due date]
+- [Work on frontend and backend of additional features]: [All members] [Next meeting]
+- [Review the grading scheme for Sprint 3 to ensure no points are missed]: [All members] [Sprint 3 due date]
+- [Plan the implementation approach for the administrator's management functionalities]: [All members] [Next meeting]
+- [Attend the POD session and update each other regarding the TA's opinions]: [All members] [Next meeting]
 
 ### Decisions Made
-- 
+- We finalized the approach for acceptance tests after having a discussion and receiving clarifications from the professor.
+- User Story 3 and User Story 4 are progressing well and are on track for Sprint 3.
+- We identified and discussed any issues encountered during the implementation of User Story 3 and User Story 4 and other parts that we are working on and decided to troubleshoot and resolve them.
+- User Story 2 is integrated with the notification feature, and its functionality is verified.
+- We will continue working on the additional features and testing.
+- The grading scheme was reviewed to ensure alignment with the requirements of Sprint 3.
 
 ### Next Steps
-- 
+- The team will continue hands-on implementation of User Story 3 and User Story 4, addressing any challenges that arise.
+- Troubleshoot and resolve any issues encountered during the implementation process to ensure smooth progress.
+- Prepare for acceptance tests and conduct them to verify the functionality of the developed features.
+- Continue working on testing to ensure a robust application.
+- Regularly check the grading scheme and Sprint 3 requirements to stay aligned with the project's objectives.
+- Continue working on additional features or remaining tasks.
+- Attend the POD session with the TA and seek her opinions to ensure we are on track for Sprint 3.
 
 
 
-## GoldenBullets_Sprint3_03_27-July-2023
+## GoldenBullets_Sprint3_03_28-July-2023
 > **Meeting type:** Online   <br>
 > **Meeting Duration:** 25 minutes <br>
 > **Attendees:** All group members
