@@ -211,3 +211,81 @@ We collectively evaluated if the requirements for Sprint 2 have been met and suc
 - Do the Demo for sprint 2 in the specified time frame provided by TA.
 - Collaborate and provide support to each other in addressing any implementation issues and doubts as they arise.
 - Prepare for Sprint 3 by gathering necessary resources and familiarizing ourselves with the requirements if needed.
+
+
+
+## GoldenBullets_Sprint3_01_20-July-2023
+> **Meeting type:** Online and In Person  <br>
+> **Meeting Duration:** 40 minutes <br>
+> **Attendees:** All group members
+
+
+### Agenda
+1. 
+
+
+### Meeting Summary
+
+
+### Action Items
+- []: [] []<br>
+- [Continue progress on hands-on implementation of remaining tasks of the core features]: [All members] [Next meeting]
+- []: [All members] [Next meeting]
+
+### Decisions Made
+- 
+
+### Next Steps
+- 
+
+
+
+## GoldenBullets_Sprint3_02_26-July-2023
+> **Meeting type:** Online and In Person  <br>
+> **Meeting Duration:** 1 hour <br>
+> **Attendees:** All group members
+
+
+### Agenda
+1. 
+
+
+### Meeting Summary
+
+
+### Action Items
+- []: [] []<br>
+- [Continue progress on hands-on implementation of remaining tasks of the core features]: [All members] [Next meeting]
+- []: [All members] [Next meeting]
+
+### Decisions Made
+- 
+
+### Next Steps
+- 
+
+
+
+## GoldenBullets_Sprint3_03_27-July-2023
+> **Meeting type:** Online   <br>
+> **Meeting Duration:** 25 minutes <br>
+> **Attendees:** All group members
+
+
+### Agenda
+1. 
+
+
+### Meeting Summary
+
+
+### Action Items
+- []: [] []<br>
+- [Continue progress on hands-on implementation of remaining tasks of the core features]: [All members] [Next meeting]
+- []: [All members] [Next meeting]
+
+### Decisions Made
+- 
+
+### Next Steps
+- 
