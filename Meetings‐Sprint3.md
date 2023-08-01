@@ -135,3 +135,57 @@ Regarding testing, we reviewed the progress made and addressed any issues encoun
 - Allocate time for polishing and implementing the suggested enhancements for the user interface.
 - Continue testing efforts and resolve any encountered issues to ensure comprehensive test coverage.
 - Continue collaborating and supporting each other to ensure the successful completion of Sprint 3.
+
+<br>
+<br>
+
+
+## GoldenBullets_Sprint3_04_31-July-2023
+> **Meeting type:** In Person  <br>
+> **Meeting Duration:** 20 minutes <br>
+> **Attendees:** All group members
+
+
+### Agenda
+1. Review the Sprint 3 requirements together to ensure we meet the grading scheme.
+2. Update each other about the progress on the remained core features. Confirm the completion of User Story 3 tasks and discuss significant progress on User Story 4.
+3. Discuss the status of the additional user stories, which are beyond the scope of Sprint 3.
+4. Review the testing progress, including unit tests, acceptance tests, and testing plan.
+5. Confirm the setup of the continuous integration test environment.
+6. Discuss the progress on User Story 6, which is beyond the scope of Sprint 3.
+7. Review the progress on UI development and plan for further enhancements.
+8. Discuss possible enhancements to consider for the next sprint. 
+
+
+### Meeting Summary
+During our fourth meeting for Sprint 3, we carefully reviewed the Sprint 3 requirements to ensure compliance with the grading scheme and alignment with the project's objectives. We are pleased to confirm that all tasks for User Story 3 have been successfully completed, and we have made significant progress on User Story 4, meeting the core features for this sprint.
+
+In addition to the core features, we discussed the status of the additional user stories, the corresponding issues created for their implementation, and their backend development is implemented.
+
+Our focus on testing has been commendable. We have written unit tests and acceptance tests and formulated a comprehensive testing plan, ensuring that our application is robust and error-free. The setup of the continuous integration test environment has also been completed, streamlining our testing efforts.
+
+Beyond the scope of Sprint 3, we have achieved a significant milestone by completing User Story 6, which highlights our commitment to excellence.
+
+The development of the user interface has been a priority for us. We have continued enhancing it to ensure a polished and user-friendly product that meets the highest standards.
+
+Looking forward, we had a fruitful discussion about possible enhancements to consider for the next sprint, enabling us to plan ahead for future development and further improvements.
+
+### Action Items
+- [Continue enhancing the UI for a more polished product]: [All members] [Next meeting]
+- [Continue progress on hands-on implementation of additional user stories]: [All members] [Next meeting]
+- [Continue testing efforts]: [All members] [Next meeting]
+- [Discuss and plan possible enhancements for the next sprint]: [All members] [Next meeting]
+
+### Decisions Made
+- User Story 3 tasks have been successfully completed, and there is significant progress on User Story 4.
+- Development on the additional user stories has commenced, and the backend work is already underway.
+- The testing process, including unit tests, acceptance tests, and the testing plan, is actively being conducted.
+- The setup for the continuous integration test environment has been completed, enhancing our testing efficiency.
+- User Story 6, beyond the scope of Sprint 3, has been developed and completed.
+- The team will continue working on enhancing the UI to deliver a polished and user-friendly product.
+
+### Next Steps
+- The team will continue working on additional user stories and enhancing the UI.
+- Testing efforts will be ongoing to ensure a robust and error-free application.
+- Future planning will involve identifying possible enhancements and improvements for the next sprint, setting the stage for continuous development.
+- We will closely monitor the release of the next sprint's description on Moodle and schedule meetings accordingly to ensure a seamless transition to the next phase of the project.
