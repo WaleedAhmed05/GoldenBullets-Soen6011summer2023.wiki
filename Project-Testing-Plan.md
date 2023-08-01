@@ -2,7 +2,7 @@
 The project aims to develop a Career Service Portal that serves as a platform for employers and candidates to interact and manage their career-related activities. The system is built using GitHub workflows for Continuous Integration/Continuous Deployment (CI/CD) and is deployed on Heroku. The testing approach involves using Pytest and unit-test libraries to create unit tests that validate the data going into the database and verify the functionality of API routes.
 
 ### Testing Plan:
-In Sprint 3, our testing efforts will be dedicated to thoroughly assessing the functionality and reliability of the Career Service Portal. The scope of testing encompasses both the back-end and front-end aspects of the application. Our primary focus will be on conducting rigorous unit tests to validate data integrity within the database and to ensure seamless functionality of API routes. Additionally, we will perform integration testing to examine the interactions between various components of the system.
+In this project, our testing efforts will be dedicated to thoroughly assessing the functionality and reliability of the Career Service Portal. The scope of testing encompasses both the back-end and front-end aspects of the application. Our primary focus will be on conducting rigorous unit tests to validate data integrity within the database and to ensure seamless functionality of API routes. Additionally, we will perform integration testing to examine the interactions between various components of the system.
 
 ### Testing Objectives and Goals:
 The testing objectives for this project are multi-faceted and encompass key aspects critical to the success of the Career Service Portal. Our goals are as follows:
