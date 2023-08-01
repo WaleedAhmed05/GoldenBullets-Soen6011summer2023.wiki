@@ -193,7 +193,7 @@
 
 3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.]()
    - Description: This user story focuses on providing candidates with the ability to filter job postings based on specific criteria, such as location, industry, or job title. Filtering options enhance the job search experience and help candidates find relevant job opportunities more efficiently.
-   - Points: 5
+   - Points: 11
    - Risks: Risks may include challenges in implementing efficient filtering mechanisms or potential performance issues when handling large datasets. There is also a risk of potential complexity in integrating multiple filtering criteria seamlessly.
    - Priority: High
 
@@ -215,7 +215,7 @@
 
 4. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.]()
    - Description: This user story focuses on providing employers with the ability to browse candidates' profiles and portfolios based on their skills and qualifications. Employers can search for potential candidates who may not have applied for a specific job posting but possess the desired skills and experiences.
-   - Points: 8 
+   - Points: 14 
    - Risks: Risks may include challenges in implementing an efficient search and filtering mechanism for candidate profiles based on skills. There is also a risk of potential complexities in integrating with the database and ensuring data accuracy.
    - Priority: Medium
 
