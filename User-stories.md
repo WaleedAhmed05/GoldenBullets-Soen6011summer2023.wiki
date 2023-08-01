@@ -154,18 +154,22 @@
 ## Additional Features
 
 1. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.]()
-   - Description: 
-   - Points: 
-   - Risks: 
-   - Priority: 
+   - Description:  This user story focuses on enabling candidates to set specific filters for job postings based on their preferences, such as location, industry, or job title. Candidates will receive updates or notifications whenever a new job posting matches their selected filters. This feature ensures that candidates stay informed about relevant job opportunities, allowing them to apply promptly and increase their chances of securing a position.
+   - Points: 8
+   - Risks: Potential risks include challenges in implementing an efficient update and notification system, ensuring reliable filtering mechanisms, and handling data synchronization for updates.
+   - Priority: Medium
 
-   - [Task 7.1: ]()
-     - Points: 
-     - 
+   - [Task 7.1: Enhance UI components for setting job posting filters and capture the preferences they choose]()
+     - Points: 2
+     -  Improve and enhance the user interface components that allow candidates to set their desired filtering criteria for job postings, including location, industry, or job title. Ensure a smooth and intuitive filtering experience for candidates.
 
-   - [Task 7.2:]()
-     - Points: 
-     - 
+   - [Task 7.2: Implement backend logic for processing candidate filters]()
+     - Points: 3
+     - Develop and optimize the necessary backend logic to handle candidate preferences, process the selected filters, and identify job postings that match the specified criteria.
+
+   - [Task 7.3: Implement the job posting update and notification system]()
+     - Points: 3
+     - Design and implement a notification system that sends updates to candidates when new job postings align with their selected filters. 
 
 
 2. [As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.]()
