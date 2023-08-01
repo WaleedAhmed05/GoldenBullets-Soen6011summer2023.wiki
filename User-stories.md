@@ -154,8 +154,38 @@
 ## Additional Features
 
 1. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.]()
+   - Description: 
+   - Points: 
+   - Risks: 
+   - Priority: 
+
+   - [Task 7.1: ]()
+     - Points: 
+     - 
+
+   - [Task 7.2:]()
+     - Points: 
+     - 
+
 
 2. [As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.]()
+   - Description: This user story involves providing employers with the functionality to send invitations to potential candidates for scheduling interviews. The feature streamlines the interview process and facilitates direct communication between employers and candidates.
+   - Points: 8
+   - Risks: Risks may include potential challenges in implementing a seamless communication system for sending invitations or potential privacy concerns related to handling candidate contact information.
+   - Priority: Medium
+
+   - [Task 8.1: Design UI components for sending interview invitations]()
+     - Points: 2
+     - Design the user interface components that allow employers to send interview invitations to potential candidates
+
+   - [Task 8.2: Implement backend logic for sending interview invitations]()
+     - Points: 4
+     - Develop the backend logic to process interview invitations and facilitate communication between employers and candidates.
+
+   - [Task 8.3: Handle candidate contact information securely]()
+     - Points: 2
+     - Implement security measures to handle candidate contact information and ensure the privacy and confidentiality of candidate data.
+
 
 3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.]()
    - Description: This user story focuses on providing candidates with the ability to filter job postings based on specific criteria, such as location, industry, or job title. Filtering options enhance the job search experience and help candidates find relevant job opportunities more efficiently.
