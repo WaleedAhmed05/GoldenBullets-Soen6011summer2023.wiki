@@ -172,23 +172,23 @@
      - Design and implement a notification system that sends updates to candidates when new job postings align with their selected filters. 
 
 
-2. [As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.]()
+2. [As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/105)
    - Description: This user story involves providing employers with the functionality to send invitations to potential candidates for scheduling interviews. The feature streamlines the interview process and facilitates direct communication between employers and candidates.
    - Points: 8
    - Risks: Risks may include potential challenges in implementing a seamless communication system for sending invitations or potential privacy concerns related to handling candidate contact information.
    - Priority: Medium
 
-   - [Task 8.1: Design UI components for sending interview invitations]()
+   - [Task 8.1: Design UI components for sending interview invitations](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/106)
      - Points: 2
      - Design the user interface components that allow employers to send interview invitations to potential candidates
 
-   - [Task 8.2: Implement backend logic for sending interview invitations]()
+   - [Task 8.2: Implement backend logic for sending interview invitations](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/107)
      - Points: 4
      - Develop the backend logic to process interview invitations and facilitate communication between employers and candidates.
 
-   - [Task 8.3: Handle candidate contact information securely]()
+   - [Task 8.3: Handle notification and status update](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/108)
      - Points: 2
-     - Implement security measures to handle candidate contact information and ensure the privacy and confidentiality of candidate data.
+     - Integrate and update the notification and status of applications
 
 
 3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.]()
