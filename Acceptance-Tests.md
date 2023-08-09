@@ -220,7 +220,7 @@
                 3.2 Check if the system can provide the same profile information as the assigned ID's.
             Expected Result: The system should return a candidate profile information corresponding to the candidate who has that specific ID.
 
-## Test suite 5
+## Test suite 6
 ### [Test suite of User story 6: As an administrator, I want to be able to view and manage all data (users, postings, applications) on the system so that I can quickly resolve any issues/questions from the users](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/57)
 
 **Test Suite for Task 6.1: Admin operating on user data functionality**
