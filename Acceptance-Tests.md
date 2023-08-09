@@ -318,3 +318,78 @@
                 2.2 Candidate find a desired job and saved the job posting
                 2.3 Candidate unsaved the job posting
             Expected Result: The jobPosting gets deleted from the saved jobs and the candidate won't be able to see it anymore.
+
+## Test suite 9
+### [Test suite of User story 8: As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/124)
+
+**Test Suite for Task 8.2: implement backend logic for sending interview invitation**
+#### Test Case 1: implement backend logic for sending interview invitation, assuming haven't send invitation yet
+
+        Description: Test if a employer can send job invitations to a candidate, whom he has never sent invitations before
+            Steps:
+                1.1 Simulate a new employer, a new candidate, and manually create a job_id
+                1.2 Check if the employer can send job invitations to the candidate with the job_id and the candidate id.
+            Expected Result: The employer is able to send job invitation to the assigned candidate.
+
+**Test Suite for Task 8.3: handle notification and updates**
+#### Test Case 2: employer has send job_interview to a candidate, the candidate needs to check his/her notification
+
+        Description: Test if a candidate can receive notification if an employer send it to him/her
+            Steps:
+                2.1 Simulate an employer sending a job_interview to an existing candidate  
+                2.2 Check if the Candidate can receive the job_interview from the employer
+            Expected Result: The Candidate can receive notification of a job_interview in short time
+
+
+## Test suite 10
+### [Test suite of User story 11 : As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates. ](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/129)
+
+**Test Suite for Task 11.2: implement backend logic for searching and filtering candidate profiles**
+#### Test Case 1: The employer wants to find potential candidate profiles by searching and filtering
+
+        Description: Test if an employer can successfully find potential candidates by filtering and searching criterias
+            Steps:
+                1.1 Simulate a new employer
+                1.2 add filtering and searching criteria
+            Expected Result: The employer is able to find profiles of potential candidates.
+
+#### Test Case 2: The employer fails to find potential candidate profiles by searching and filtering
+
+        Description: Test if an employer fails to find potential candidates by filtering and searching criteria, what will happen
+            Steps:
+                2.1 Simulate a new employer
+                2.2 add filtering and searching criteria
+            Expected Result: The employer finds an empty list of potential candidate profile
+**Test Suite for Task 11.4: shortlist potential candidates**
+
+Test Case 1: The employer wants to shortlist candidate and later come back to view his profile
+
+        Description: Test if an employer can successfully save the candidate info and come back to review the profile
+            Steps:
+                1.1 Simulate a new employer
+                1.2 save some candidate's info and exit
+                1.3 relog in and find saved candidate profile
+            Expected Result: The employer is able to find profiles of potential candidates after he saved it
+
+Test Case 2: The employer unshortlist the candidate's profile
+
+        Description: Test if an employer can cancel shortlisting the candidate's profile
+            Steps:
+                2.1 Simulate a new employer
+                2.2 save some candidate's info and exit
+                2.3 relog in, unsaved the candidate's profile and exit
+                2.4 log in again and check if he can see the candidate's profile in his list
+            Expected Result: The employer unable to see the candidate's profile after unsaving it
+
+**Test Suite for Task 11.5: invite candidates to apply job posts**
+
+Test Case 1: The employer wants to invite potential candidate to apply for his job
+
+        Description: Test if an employer can successfully invite the candidate to apply for the job
+            Steps:
+                1.1 Simulate a new employer
+                1.2 filtering and checking candidates' info
+                1.3 find some potential candidates and invite them to apply for the job
+            Expected Result: The employer is able to find profiles of potential candidates after he invite those candidates to apply for the jobs
+
+
