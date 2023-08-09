@@ -153,25 +153,25 @@
 
 ## Additional Features
 
-1. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.]()
+1. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/114)
    - Description:  This user story focuses on enabling candidates to set specific filters for job postings based on their preferences, such as location, industry, or job title. Candidates will receive updates or notifications whenever a new job posting matches their selected filters. This feature ensures that candidates stay informed about relevant job opportunities, allowing them to apply promptly and increase their chances of securing a position.
    - Points: 10
    - Risks: Potential risks include challenges in implementing an efficient update and notification system, ensuring reliable filtering mechanisms, and handling data synchronization for updates.
    - Priority: Medium
 
-   - [Task 7.1: Enhance UI components for setting job posting filters to be able to set alerts on selected job filters]()
+   - [Task 7.1: Enhance UI components for setting job posting filters to be able to set alerts on selected job filters](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/115)
      - Points: 2
      -  Improve and enhance the user interface components that allow candidates to set their desired filtering criteria for job postings, including location, industry, or job title. Ensure a smooth and intuitive filtering experience for candidates.
 
-   - [Task 7.2: Implement backend logic to keep track of candidate alerts on job post filters]()
+   - [Task 7.2: Implement backend logic to keep track of candidate alerts on job post filters](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/116)
      - Points: 3
      - Develop and optimize the necessary backend logic to handle candidate preferences.
 
-   - [Task 7.3: Implement backend logic to find new job posts that matches candidate alerts]()
+   - [Task 7.3: Implement backend logic to find new job posts that matches candidate alerts](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/117)
      - Points: 3
      - Develop and optimize the necessary backend logic to process all the selected filters, and identify job postings that match the specified criteria.
 
-   - [Task 7.4: Enhance the job posting update and notification system]()
+   - [Task 7.4: Enhance the job posting update and notification system](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/118)
      - Points: 2
      - Design and implement a notification system that sends updates to candidates when new job postings align with their selected filters. 
 
@@ -194,25 +194,25 @@
      - Integrate and update the notification and status of applications
 
 
-3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.]()
+3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/64)
    - Description: This user story focuses on providing candidates with the ability to filter job postings based on specific criteria, such as location, industry, or job title. Filtering options enhance the job search experience and help candidates find relevant job opportunities more efficiently.
    - Points: 11
    - Risks: Risks may include challenges in implementing efficient filtering mechanisms or potential performance issues when handling large datasets. There is also a risk of potential complexity in integrating multiple filtering criteria seamlessly.
    - Priority: High
 
-   - [Task 9.1: Design UI components for job posting filtering]()
+   - [Task 9.1: Design UI components for job posting filtering](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/65)
      - Points: 2
      - Design the user interface components that allow candidates to specify their desired filtering criteria, such as location, industry, or job title.
 
-   - [Task 9.2: Implement backend logic for filtering job postings]()
+   - [Task 9.2: Implement backend logic for filtering job postings](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/66)
      - Points: 3
      -  Develop the backend logic to process the filtering criteria and retrieve job postings that match the specified criteria.
 
-   - [Task 9.3: Implement backend logic to save/bookmark job postings]()
+   - [Task 9.3: Implement backend logic to save/bookmark job postings](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/89)
      - Points: 3
      -  Develop the backend logic to save/bookmark job postings
 
-   - [Task 9.4: Design UI components to save/bookmark job postings]()
+   - [Task 9.4: Design UI components to save/bookmark job postings](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/90)
      - Points: 3
      - Design the user interface components that allow candidates to bookmark filtered job postings
 
