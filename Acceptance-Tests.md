@@ -251,3 +251,30 @@
                 1.1 Simulate a admin and access the database api
                 1.2 Create new job application, update the information, delete the job application
             Expected Result: The admin is able to create, update and delete job application information, and the database shows correct updated results.
+
+## Test suite 7
+### [Test suite of User story 5: As a user, I want to sign up and login using my Google account](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/50)
+
+**Test Suite for Task 5.1: Add OAuth backend handler**
+#### Test Case 1: log in as an employer
+
+        Description: Test when users want to log in the app as an employer
+            Steps:
+                1.1 Simulate a new user
+                1.2 Simulate when the new user wants to register as the employer
+            Expected Result: The user successfully registered as an employer
+
+#### Test Case 2: log in as a candidate
+
+        Description: Test when users want to log in the app as a candidate
+            Steps:
+                2.1 Simulate a new user
+                2.2 Simulate when the new user wants to register as a candidate
+            Expected Result: The user successfully registered as a candidate
+#### Test Case 3: log in without a role
+
+        Description: Test when users want to log in the app as a candidate
+            Steps: 
+                3.1 Simulate a new user
+                3.2 Simulate when the new user wants to access the main page without a specific role
+            Expected Result: The user is redirected to an error page and needs to select a role.
