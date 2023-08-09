@@ -193,3 +193,29 @@
                 4.1 Submit a new job application as a candidate.
                 4.2 Confirm that the notification system is triggered and notifies the employer about the new application.
             Expected Result: The employer should receive a notification when a new job application is submitted.
+
+## Test suite 5
+### [Test suite of User story 4: As a candidate, I want to create and manage my profile so that I can present my academic and work experiences to potential employers](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/121)
+
+#### Test Case 1: Verify that the job posts page is accessible
+
+        Description: Test if the system can upload the candidate's profile when the profile to the candidate
+            Steps:
+                1.1 Simulate a new profile submission.
+                1.2 Check if the system can get an uploaded profile for the assigned candidate.
+            Expected Result: The candidate should see his/her profile uploaded.
+### Test Case 2: Verify that the profile uploading function can update the profile
+
+        Description: Test if the system can get an updated version of candidate's profile when uploading a new version of the profile
+            Steps:
+                2.1 Simulate a new profile submission on a candidate with an existing profile.
+                2.2 Check if the system can get an uploaded profile for the assigned candidate.
+            Expected Result: The candidate should see his/her profile updated.       
+
+### Test Case 3: Verify if the get profile function is working given a specific candidate ID
+
+        Description: Test if the system can get a candidate's profile when providing the candidate ID
+            Steps:
+                3.1 Simulate a getProfile call on a candidate with an assigned ID.
+                3.2 Check if the system can provide the same profile information as the assigned ID's.
+            Expected Result: The system should return a candidate profile information corresponding to the candidate who has that specific ID.
