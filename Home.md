@@ -1,12 +1,11 @@
 <br>
 
-
 **Welcome to the GoldenBullets-Soen6011summer2023 wiki!** 
 
 
 
 
-### Table of Contents
+## Table of Contents
 
 - [Acceptance Tests](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests)
 - [Features' Demonstrations](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Features'-Demonstrations)
