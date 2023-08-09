@@ -77,3 +77,28 @@ Our team recognizes the significance of a polished presentation. In light of thi
 <br>
 <br>
 
+## GoldenBullets_Sprint4_03_09-August-2023
+> **Meeting type:** Online and In Person  <br>
+> **Meeting Duration:** 1 hour and 10 minutes <br>
+> **Attendees:** All group members
+
+
+### Agenda
+1. 
+
+
+### Meeting Summary
+
+
+
+### Action Items
+- [Coordinate a presentation practice session before the demo]: [All members] [Next meeting]
+- 
+
+### Decisions Made
+- 
+
+### Next Steps
+- 
+
+
