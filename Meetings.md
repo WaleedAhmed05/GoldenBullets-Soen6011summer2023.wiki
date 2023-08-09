@@ -41,4 +41,5 @@
 
 * [GoldenBullets_Sprint4_02_07-August-2023](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Meetings%E2%80%90Sprint4#goldenbullets_sprint4_02_07-august-2023)
 
+* [GoldenBullets_Sprint4_03_09-August-2023](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Meetings%E2%80%90Sprint4#goldenbullets_sprint4_03_09-august-2023)
 
