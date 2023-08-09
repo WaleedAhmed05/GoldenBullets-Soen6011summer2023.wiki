@@ -219,3 +219,35 @@
                 3.1 Simulate a getProfile call on a candidate with an assigned ID.
                 3.2 Check if the system can provide the same profile information as the assigned ID's.
             Expected Result: The system should return a candidate profile information corresponding to the candidate who has that specific ID.
+
+## Test suite 5
+### [Test suite of User story 6: As an administrator, I want to be able to view and manage all data (users, postings, applications) on the system so that I can quickly resolve any issues/questions from the users](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/57)
+
+**Test Suite for Task 6.1: Admin operating on user data functionality**
+#### Test Case 1: Implement user data management functionality
+
+        Description: Test if an admin can create, edit or delete the user data
+            Steps:
+                1.1 Simulate a admin and access the database api
+                1.2 Create new user(employer/candidate), update the user information, delete the user
+            Expected Result: The admin is able to create, update and delete user information, and the database shows correct updated results.
+
+**Test Suite for Task 6.2: Admin operating on jobpost data functionality**
+
+#### Test Case 1: Implement user jobpost management functionality
+
+        Description: Test if an admin can create, edit or delete the job post data
+            Steps:
+                1.1 Simulate a admin and access the database api
+                1.2 Create new jobpost, update the information, delete the jobpost
+            Expected Result: The admin is able to create, update and delete job post information, and the database shows correct updated results.
+
+**Test Suite for Task 6.3: Admin operating on jobapplication data functionality**
+
+#### Test Case 1: implement user jobapplication management functionality
+
+        Description: Test if an admin can create, edit or delete the job application data
+            Steps:
+                1.1 Simulate a admin and access the database api
+                1.2 Create new job application, update the information, delete the job application
+            Expected Result: The admin is able to create, update and delete job application information, and the database shows correct updated results.
