@@ -278,3 +278,43 @@
                 3.1 Simulate a new user
                 3.2 Simulate when the new user wants to access the main page without a specific role
             Expected Result: The user is redirected to an error page and needs to select a role.
+
+
+## Test suite 8
+### [Test suite of User story 9: As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/64)
+
+**Test Suite for Task 9.2: implement backend logic for filtering jobposting**
+#### Test Case 1: test filtering by industries
+
+        Description: Test if a candidate can find desired job by filtering the industry
+            Steps:
+                1.1 Simulate a new candidate
+                1.2 Use the filtering method to find desired industry
+            Expected Result: The candidate is able to find jobs he wants based on the filtering industry result.
+
+#### Test Case 2: test filtering by job type
+
+        Description: Test if a candidate can find desired job by filtering the job type
+            Steps:
+                2.1 Simulate a new candidate
+                2.2 Use the filtering method to find desired job type
+            Expected Result: The candidate is able to find jobs he wants based on the filtering job type.
+
+**Test Suite for Task 9.3: handle backend logic to save job postings**
+#### Test Case 1: candidate find desired job, want to save it for later application
+
+        Description: Test if a candidate can save the job posting, and access it later
+            Steps:
+                1.1 Simulate a new candidate
+                1.2 Candidate find a desired job and saved the job posting
+                1.3 Candidate access the job based on the saved job posting in the system
+            Expected Result: The Candidate is able to access the job posting based on the saved job posting in the system
+
+#### Test Case 2: candidate find desired job, save it for later application but later want to unsave it
+
+        Description: Test if a candidate can save the job posting, and access it later
+            Steps:
+                2.1 Simulate a new candidate
+                2.2 Candidate find a desired job and saved the job posting
+                2.3 Candidate unsaved the job posting
+            Expected Result: The jobPosting gets deleted from the saved jobs and the candidate won't be able to see it anymore.
