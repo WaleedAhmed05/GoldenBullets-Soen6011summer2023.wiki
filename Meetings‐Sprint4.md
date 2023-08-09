@@ -84,21 +84,30 @@ Our team recognizes the significance of a polished presentation. In light of thi
 
 
 ### Agenda
-1. 
+1. Check the status of pull requests.
+2. Update on hands-on work.
+3. Discussion on demo presentation and cohesion.
+4. Review remaining tasks and provide assistance
 
 
 ### Meeting Summary
+In this in-person meeting, we focused on several critical areas to ensure our successful sprint completion. Our discussion covered a range of hands-on tasks, including testing and completing user acceptance tests for the additional features. We're actively engaged in front-end testing, and we'll continue adding more unit tests as feasible. Our work also involves progressing with additional user stories, implementing the new UI, and ensuring a clear codebase with meaningful comments.
+
+Preparations for the upcoming demo are in full swing. We're crafting a cohesive presentation that effectively showcases various aspects of the project, including frontend and backend implementations, user stories, and the new UI. The presentation order has been finalized to ensure a logical narrative.
+
+We also reviewed outstanding tasks collectively, clarifying remaining work and providing support to overcome challenges. By defining the remaining tasks clearly, we aim to optimize time usage and accelerate progress.
 
 
 
 ### Action Items
-- [Coordinate a presentation practice session before the demo]: [All members] [Next meeting]
-- 
+- [Continue hands-on work and pull request completion]: [All members] [Sprint4 Demo]
+- [Collaborate on refining the demo presentation]: [All members] [Sprint4 Demo]
 
 ### Decisions Made
-- 
+- The presentation order for the demo has been finalized.
+- Remaining tasks have been clearly defined to accelerate each other's progress and use time more efficiently.
 
 ### Next Steps
-- 
-
+- Maintaining our collaborative effort to finalize hands-on work and pull requests
+- Work together to refine and practice the demo presentation, ensuring its cohesiveness and effective delivery.
 
