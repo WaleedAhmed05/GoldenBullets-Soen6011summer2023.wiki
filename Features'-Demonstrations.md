@@ -12,23 +12,23 @@ Please navigate through the sections below to explore the user stories, acceptan
 
 
 1. [As a candidate, I want to browse available job posts on the website so that I can find potential jobs I might be interested in.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/15)
- - Acceptance test :  [Test suite 1 for User Story 1](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-1)
+   - Acceptance test :  [Test suite 1 for User Story 1](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-1)
  
 
 2. [As an employer, I want to create and manage job postings so that I can get applications from interested candidates.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/32)
- - Acceptance test :  [Test suite 2 for User Story 2](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-2)
+   - Acceptance test :  [Test suite 2 for User Story 2](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-2)
 
 
 
 
 3. [As a candidate, I want to apply to job postings and be notified if I am selected so that I can track my application status.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/33)
- - Acceptance test :  [Test suite 3 for User Story 3](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-3)
+   - Acceptance test :  [Test suite 3 for User Story 3](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-3)
 
 
    
 
 4. [As a candidate, I want to create and manage my profile so that I can present my academic and work experiences to potential employers.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/22)
- - Acceptance test :  [Test suite 5 for User Story 4](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-5)
+   - Acceptance test :  [Test suite 5 for User Story 4](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-5)
 
 
 
@@ -37,18 +37,18 @@ Please navigate through the sections below to explore the user stories, acceptan
 > :information_source: **Detailed Information:** For an in-depth look at **basic user story**:star: details, including description, risk, priority, points, tasks, and task points, and links to their related issues, please [refer to this link: _basic features_](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/User-stories#basic-features).
 
 1. [As a candidate/employer/administrator, I want to sign up and login using my Google account so that I do not have to manage another set of username/password for this website.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/50)
- - Acceptance test :  [Test suite 7 for User Story 5](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-7)
+   - Acceptance test :  [Test suite 7 for User Story 5](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-7)
 
 
 2. [As an administrator, I want to be able to view and manage all data (users, postings, applications) on the system so that I can quickly resolve any issues/questions from the users.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/57)
-  - Acceptance test :  [Test suite 6 for User Story 6](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-6)
+    - Acceptance test :  [Test suite 6 for User Story 6](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-6)
 
 
 ## Additional Features
 > :information_source: **Detailed Information:** For an in-depth look at **additional user story**:star: details, including description, risk, priority, points, tasks, and task points, and links to their related issues, please [refer to this link: _additional features_](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/User-stories#additional-features).
 
 
-1. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.]()
+1. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/114)
   
 
 
@@ -57,9 +57,9 @@ Please navigate through the sections below to explore the user stories, acceptan
 
 
 
-3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.]()
+3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/64)
 
 
 
-4. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.]()
+4. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/67)
    
