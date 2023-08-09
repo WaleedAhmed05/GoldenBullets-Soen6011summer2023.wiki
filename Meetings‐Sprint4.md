@@ -19,9 +19,9 @@ During this comprehensive meeting, we reviewed the Sprint 4 grading scheme and r
 In our continuous pursuit of excellence, testing remains pivotal. Our goal is to increase unit test coverage and conduct acceptance tests for the additional user stories. We emphasized the need to thoroughly review the grading scheme to ensure we don't overlook any detail or point.
 
 ### Action Items
-- [Continue work for the search feature and other additional features]: [All members] [Sprint 4 Due Date]
-- [Complete integration of UI for home and login pages]: [All members] [Sprint 4 Due Date]
-- [Focus on increasing unit test coverage and conduct acceptance tests]: [All members] [Sprint 4 Due Date]
+- [Continue work for the search feature and other additional features]: [All members, specifically Sadman, Yugansh, and Nastaran] [Sprint 4 Due Date]
+- [Complete integration of UI for home and login pages]: [All members, specifically Nastaran and Dina] [Sprint 4 Due Date]
+- [Focus on increasing unit test coverage and conduct acceptance tests]: [All members, specifically Waleed and Simon] [Sprint 4 Due Date]
 - [Continue supporting each other in troubleshooting and reviewing pull requests]: [All members] [Sprint 4 Due Date]
 - [Thoroughly review the Sprint 4 grading scheme]: [All members] [Next meeting]
 
