@@ -49,22 +49,30 @@ In our continuous pursuit of excellence, testing remains pivotal. Our goal is to
 
 
 ### Agenda
-1. 
+1. Quick update and mutual support.
+2. Discussion on grading scheme and requirements.
+3. Clarification on specific points, like comments and bugsReport.
+4. Planning for a presentation practice session.
 
 
 ### Meeting Summary
+During this concise in-person meeting, we shared individual progress updates and extended our unwavering support to each other, ensuring that we continue hands-on with the works as discussed in the previous meeting. Collaboratively, we delved into a comprehensive review of the Sprint 4 grading scheme and requirements. It came to our attention that specific nuances, such as comments, warrant careful consideration. Although comments are in place, there's an emphasis on revisiting and improving them to the best possible standards. We collectively addressed a lingering question about the necessity of a bugsReport, and the consensus was it is not required for this project and have asked the TA and get their confirmation regard it as well.
 
+Our team recognizes the significance of a polished presentation. In light of this, we have decided to conduct a practice session ahead of the formal demo. This practice session aims to enhance our presentation's quality and cohesion. Coordinated efforts were made to determine an optimal time for this practice session.
 
 ### Action Items
-- []: [] [Next meeting]<br>
-- [Check the Sprint 4 grading scheme]: [All members] [Next meeting]
+- [Coordinate a presentation practice session before the demo]: [All members] [Next meeting]
+- [Thoroughly review the Sprint 4 grading scheme]: [All members] [Next meeting]
+- [Continue the hands-on implementation of tasks as discussed in the previous meeting]: [All members] [Sprint 4 Due Date]
 
 ### Decisions Made
-- 
+- The team agreed to forego the bugsReport, as it holds no relevance to our project.
+- We remain steadfast in our commitment to hands-on implementation and surpassing the sprint's objectives.
 
 ### Next Steps
-- The team will continue the hands-on implementation of User Story 3 and User Story 4, striving to meet the sprint's objectives.
--
+- Devote efforts to preparing for the impending presentation practice session.
+- Maintain focus on completing the remaining tasks to ensure effective demo preparation.
+
 
 <br>
 <br>
