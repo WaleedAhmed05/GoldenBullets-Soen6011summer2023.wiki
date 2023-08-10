@@ -14,6 +14,12 @@ Please navigate through the sections below to explore the user stories, acceptan
 1. [As a candidate, I want to browse available job posts on the website so that I can find potential jobs I might be interested in.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/15)
    - Acceptance test :  [Test suite 1 for User Story 1](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-1)
  
+:clapper: **Log in as Candidate, browse the jobs, see the detail of the jobs and the companies** 
+
+
+![user-story-1](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/browse%20job-size%20reduced.gif?raw=true)
+
+
 
 2. [As an employer, I want to create and manage job postings so that I can get applications from interested candidates.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/32)
    - Acceptance test :  [Test suite 2 for User Story 2](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-2)
