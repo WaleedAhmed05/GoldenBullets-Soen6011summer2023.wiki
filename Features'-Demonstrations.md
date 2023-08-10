@@ -84,12 +84,15 @@ Please navigate through the sections below to explore the user stories, acceptan
 > :information_source: **Detailed Information:** For an in-depth look at **additional user story**:star: details, including description, risk, priority, points, tasks, and task points, and links to their related issues, please [refer to this link: _additional features_](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/User-stories#additional-features).
 
 
-1. [As a candidate, I want to receive notifications whenever a new job is posted based on my selected filters so that I can apply on time.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/114)
-  
-
-
 2. [As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/105)
   
+
+:clapper:
+ - **Employer can see the applied application for the posted jobs and the candidates profile and CV, they could accept/reject/ask for interview; with asking for interview they will fill out the invitation form (date, time, and location)**
+- **Candidate could see the application status and the invitation notification with the details (date, time, and location of the interview)**
+
+![user-story-8](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/askinterview.gif?raw=true)
+
 
 
 
