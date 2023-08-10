@@ -38,6 +38,9 @@ Please navigate through the sections below to explore the user stories, acceptan
 
 1. [As a candidate/employer/administrator, I want to sign up and login using my Google account so that I do not have to manage another set of username/password for this website.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/50)
    - Acceptance test :  [Test suite 7 for User Story 5](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-7)
+   - Here you can see in the log in as the candidate with google account works successfully. 
+
+![user-story-5](https://drive.google.com/file/d/1uaoKB_CB_fk40W8xdMqDuYjaYTndTaWG/view?usp=sharing?raw=true)
 
 
 2. [As an administrator, I want to be able to view and manage all data (users, postings, applications) on the system so that I can quickly resolve any issues/questions from the users.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/57)
@@ -67,6 +70,8 @@ Please navigate through the sections below to explore the user stories, acceptan
 ## Tests
 
 To ensure the reliability and correctness of our project's functionality, a comprehensive suite of unit tests has been developed and executed. A video demonstrating the successful passing of these unit tests can be viewed below. <br>
+
+
 ![unit-tests](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/blob/main/UI-Screenshots/unit-tests.gif?raw=true)
 
 
