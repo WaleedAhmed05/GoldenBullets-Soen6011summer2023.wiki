@@ -39,8 +39,14 @@ Please navigate through the sections below to explore the user stories, acceptan
 3. [As a candidate, I want to apply to job postings and be notified if I am selected so that I can track my application status.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/33)
    - Acceptance test :  [Test suite 3 for User Story 3](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-3)
 
+:clapper: 
+- **candidate browse he jobs, select a job to apply for it, will fill out the application form which is filled their profile info and they could edit it as well, while the candidate send the application could track the status and will see it is pending** 
+- **Employer will receive notification for the new application with the details and could mark it as read, then could accept/reject/ask for interview; here the employer reject the application; the candidate would receive notification and could see the new status for their application.** 
 
-   
+
+![user-story-3](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/user%20story%203.gif?raw=true)
+
+
 
 4. [As a candidate, I want to create and manage my profile so that I can present my academic and work experiences to potential employers.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/22)
    - Acceptance test :  [Test suite 5 for User Story 4](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-5)
