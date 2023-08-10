@@ -40,7 +40,7 @@ Please navigate through the sections below to explore the user stories, acceptan
    - Acceptance test :  [Test suite 7 for User Story 5](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-7)
    - Here you can see in the log in as the candidate with google account works successfully. 
 
-![user-story-5](https://drive.google.com/file/d/1uaoKB_CB_fk40W8xdMqDuYjaYTndTaWG/view?usp=sharing?raw=true)
+![user-story-5](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/login%20google%20acoount-downsized.gif?raw=true)
 
 
 2. [As an administrator, I want to be able to view and manage all data (users, postings, applications) on the system so that I can quickly resolve any issues/questions from the users.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/57)
