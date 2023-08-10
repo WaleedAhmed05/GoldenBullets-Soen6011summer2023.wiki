@@ -57,7 +57,11 @@ Please navigate through the sections below to explore the user stories, acceptan
 4. [As a candidate, I want to create and manage my profile so that I can present my academic and work experiences to potential employers.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/22)
    - Acceptance test :  [Test suite 5 for User Story 4](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-5)
 
+ 
+:clapper: **As a candidate update my profile, the employer would see the candidates and the profiles and will see the latest version of the profile** 
 
+
+![user-story-4](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/userstory%204.gif?raw=true)
 
 
 ## Basic Features
