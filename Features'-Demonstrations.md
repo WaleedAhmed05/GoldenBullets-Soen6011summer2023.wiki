@@ -17,7 +17,22 @@ Please navigate through the sections below to explore the user stories, acceptan
 
 2. [As an employer, I want to create and manage job postings so that I can get applications from interested candidates.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/32)
    - Acceptance test :  [Test suite 2 for User Story 2](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-2)
+<br>
 
+:clapper: :one: **Log in as Employer** 
+
+
+![user-story-2-1](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/loginemployee-downsized.gif?raw=true)
+
+:clapper: :two: **Create or edit job posting**
+
+
+![user-story-2-2](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/postedit%20a%20job.gif?raw=true)
+
+:clapper: :three: **Edit the company details** 
+
+
+![user-story-2-3](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/edit%20company%20detail.gif?raw=true)
 
 
 
@@ -38,7 +53,9 @@ Please navigate through the sections below to explore the user stories, acceptan
 
 1. [As a candidate/employer/administrator, I want to sign up and login using my Google account so that I do not have to manage another set of username/password for this website.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/50)
    - Acceptance test :  [Test suite 7 for User Story 5](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-7)
-   - Here you can see in the log in as the candidate with google account works successfully. 
+
+
+:clapper:  **Log in as the candidate with google account works successfully**
 
 ![user-story-5](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/login%20google%20acoount-downsized.gif?raw=true)
 
