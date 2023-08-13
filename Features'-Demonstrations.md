@@ -80,6 +80,10 @@ Please navigate through the sections below to explore the user stories, acceptan
     - Acceptance test :  [Test suite 6 for User Story 6](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-6)
 
 
+:clapper:
+
+![user-story-6](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/adminflask.gif?raw=true)
+
 ## Additional Features
 > :information_source: **Detailed Information:** For an in-depth look at **additional user story**:star: details, including description, risk, priority, points, tasks, and task points, and links to their related issues, please [refer to this link: _additional features_](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/User-stories#additional-features).
 
