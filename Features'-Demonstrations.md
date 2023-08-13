@@ -89,7 +89,7 @@ Please navigate through the sections below to explore the user stories, acceptan
 
 
 2. [As an employer, I want to send invitations to potential candidates so that I can schedule their interviews.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/105)
-  - Acceptance test :  [Test suite 9 for User Story 8](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-9)
+     - Acceptance test :  [Test suite 9 for User Story 8](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-9)
   
 
 :clapper:
@@ -102,11 +102,11 @@ Please navigate through the sections below to explore the user stories, acceptan
 
 
 3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/64)
-  - Acceptance test :  [Test suite 8 for User Story 9](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-8)
+     - Acceptance test :  [Test suite 8 for User Story 9](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-8)
 
 
 4. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/67)
-  - Acceptance test :  [Test suite 10 for User Story 11](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-10)  
+     - Acceptance test :  [Test suite 10 for User Story 11](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-10)  
  
 ## Tests
 
