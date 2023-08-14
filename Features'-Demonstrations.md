@@ -104,6 +104,16 @@ Please navigate through the sections below to explore the user stories, acceptan
 3. [As a candidate, I want to filter job postings based on various criteria like location, industry, or job title so that I can better find the jobs matching my needs.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/64)
      - Acceptance test :  [Test suite 8 for User Story 9](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-8)
 
+:clapper: **Candidate can browse the jobs based on location (e.g. NYC), title and description (e.g. software), type: full time, part time, contract, or internship (e.g. part time), or the industry (e.g. Computer)**
+
+![user-story-9-1](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/candidate%20search%201.gif?raw=true)
+
+
+
+:clapper: **Candidate can save the interested jobs in their saved jobs list and un-save them**
+
+![user-story-9-2](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/candidate%20saved%202.gif?raw=true)
+
 
 4. [As a employer, I want to browse the candidates with appropriate skills based on their portfolios (they need not necessarily have applied for the job post) so that I can proactively identify potential candidates.](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/issues/67)
      - Acceptance test :  [Test suite 10 for User Story 11](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/wiki/Acceptance-Tests#test-suite-10)  
