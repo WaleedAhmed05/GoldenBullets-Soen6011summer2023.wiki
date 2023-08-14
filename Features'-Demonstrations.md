@@ -138,10 +138,14 @@ Please navigate through the sections below to explore the user stories, acceptan
 
 To ensure the reliability and correctness of our project's functionality, a comprehensive suite of unit tests has been developed and executed. A video demonstrating the successful passing of these unit tests can be viewed below. <br>
 
+:clapper: **Test**
+
 
 ![unit-tests](https://github.com/sadmansh/GoldenBullets-Soen6011summer2023/blob/main/UI-Screenshots/unit-tests.gif?raw=true)
 
 
 
+:clapper: **Test Front-End**
 
+![test-front](https://github.com/Nastaran-Naseri/addingFrontMine/blob/master/test%20front.gif?raw=true)
 
